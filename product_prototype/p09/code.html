@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "brand-accent-green": "#76D11B", "on-secondary-container": "#4c6a45", "surface-container-highest": "#e1e3dc", "primary": "#396a00", "secondary-fixed": "#c9ecbe", "status-badge-text": "#1E3A1A", "surface-container": "#edefe8", "on-secondary-fixed": "#052105", "error-container": "#ffdad6", "text-primary": "#111410", "primary-container": "#8ae62c", "inverse-on-surface": "#f0f1ea", "on-tertiary": "#ffffff", "text-secondary": "#6A7268", "tertiary-fixed-dim": "#81dd2a", "rating-green": "#2F9E18", "surface-container-lowest": "#ffffff", "secondary-container": "#c7e9bb", "background": "#f9faf3", "surface-tint-green": "#EBFCD8", "on-tertiary-fixed-variant": "#285000", "status-badge-bg": "#E9F8D6", "outline-variant": "#c0cab0", "surface-card": "#FFFFFF", "surface-tint": "#396a00", "inverse-primary": "#82dd21", "secondary-fixed-dim": "#aed0a3", "surface-variant": "#e1e3dc", "tertiary": "#376b00", "surface-canvas": "#F7F9F6", "surface-container-high": "#e7e9e2", "secondary": "#486641", "on-primary-fixed": "#0d2000", "on-surface": "#191c18", "border-subtle": "#EBF0E8", "surface-tint-mint": "#DDF9E6", "surface-container-low": "#f3f4ed", "tertiary-fixed": "#9cfb48", "on-secondary-fixed-variant": "#314e2c", "on-primary-container": "#356300", "outline": "#707a64", "on-primary-fixed-variant": "#2a5000", "surface": "#f9faf3", "primary-fixed": "#9dfb41", "on-error": "#ffffff", "inverse-surface": "#2e312d", "on-tertiary-fixed": "#0d2000", "error": "#ba1a1a", "surface-bright": "#f9faf3", "on-primary": "#ffffff", "tertiary-container": "#89e634", "on-background": "#191c18", "on-error-container": "#93000a", "text-tertiary": "#9CA49A", "accent-banner-to": "#E8FBE1", "primary-fixed-dim": "#82dd21", "on-tertiary-container": "#336300", "surface-dim": "#d9dbd4", "on-secondary": "#ffffff", "on-surface-variant": "#404a36", "accent-banner-from": "#D5F97E" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xxs": "0.125rem", "space-xs": "0.25rem", "space-xl": "1.25rem", "space-2xl": "1.5rem", "gutter": "0.75rem", "space-md": "0.75rem", "space-sm": "0.5rem", "margin-detail": "1.25rem", "space-lg": "1rem", "margin": "1rem", "gutter-waterfall": "0.5rem" }, fontFamily: { "label-badge": ["Inter"], "display-hero": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "tabbar-label": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-capsule": ["Inter"] }, fontSize: { "label-badge": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "display-hero": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-lg": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["15px", { "lineHeight": "22px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "tabbar-label": ["10px", { "lineHeight": "14px", "fontWeight": "600" }], "headline-md": ["17px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-md": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-capsule": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 inset-x-0 z-50 bg-background/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] pt-safe"><div class="h-12 flex items-center justify-between pl-margin pr-[108px]"><button aria-label="返回" class="w-11 h-11 -ml-space-xs flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container active:scale-95 transition-all duration-150" onclick="history.back()"><span class="material-symbols-outlined text-[22px] leading-none select-none">arrow_back_ios_new</span></button><div class="flex-1 min-w-0 text-center px-space-xs"><h1 class="font-headline-md text-headline-md text-text-primary truncate tracking-tight">Gear Review Detail</h1></div><div aria-hidden="true" class="w-11 shrink-0 pointer-events-none"></div></div></header><main class="flex-1 flex flex-col relative w-full pt-12 pb-safe bg-background px-margin-detail"><div class="flex flex-col w-full pb-24">
+<!-- Top Gallery Carousel Card -->
+<div class="relative w-full aspect-square bg-surface-container-lowest rounded-DEFAULT overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Professional studio shot of a high-end pickleball paddle named Aero Pro resting on a sleek white pedestal. The paddle features matte T700 carbon fiber texture with vibrant electric lime green accents, wrapped grip tape in pale sage, set against a soft ambient minimalist background with clean daylight studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq_Pm828MeiwQ44aCKcLX1XTxuGyaj0s7Ii88pvcOMu6pRQ1kO6BeTWD0DMmK3nU4Uwr6Gt8vrjNlu7eP4JCzeQ_O10plE-W-8hO6XKFmYfaedc5zEUCCZBB98jJ_KeFMK2fSCrLw0IH9XGpDdEN3ckjuY5Aytdms8osOoQztHnbOiipLgG25AtNJwmH-6qUHbt6pWmoK5NGaCh1mjJ4cQszT8O9_fbHrCwndxH4Z9"/>
+<!-- Top Tags Floating -->
+<div class="absolute top-space-md left-space-md flex items-center space-x-space-xs z-10">
+<span class="inline-flex items-center px-space-sm h-6 rounded-full bg-status-badge-bg text-status-badge-text font-label-capsule text-label-capsule shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-rating-green mr-1 animate-pulse"></span>
+        在售 · 官方自营
+      </span>
+<span class="inline-flex items-center px-space-sm h-6 rounded-full bg-surface-tint-green text-status-badge-text font-label-capsule text-label-capsule">
+        USAPA认证
+      </span>
+</div>
+<!-- Favorite & Share floating icons -->
+<div class="absolute top-space-md right-space-md flex flex-col space-y-space-xs z-10">
+<button aria-label="收藏" class="w-11 h-11 rounded-full bg-surface-card/90 backdrop-blur-md flex items-center justify-center text-text-primary shadow-sm active:scale-95 transition-transform" id="quickFavBtn">
+<span class="material-symbols-outlined text-[20px] text-text-secondary" id="quickFavIcon">favorite</span>
+</button>
+</div>
+<!-- Carousel Indicator Pill -->
+<div class="absolute bottom-space-md right-space-md px-space-sm py-0.5 rounded-full bg-inverse-surface/60 backdrop-blur-md text-inverse-on-surface font-label-badge text-label-badge">
+<span class="font-bold text-inverse-on-surface">1</span> / 6
+    </div>
+</div>
+<!-- Price & Title Section -->
+<div class="mt-space-md bg-surface-card rounded-DEFAULT p-space-lg shadow-sm flex flex-col">
+<!-- Price Row -->
+<div class="flex items-baseline justify-between mb-space-xs">
+<div class="flex items-baseline space-x-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">¥</span>
+<span class="font-display-hero text-display-hero text-text-primary font-extrabold tracking-tight">499 - 559</span>
+</div>
+<div class="inline-flex items-center space-x-1 bg-surface-tint-green px-space-sm py-1 rounded-full">
+<span class="material-symbols-outlined text-rating-green text-[14px]">local_fire_department</span>
+<span class="font-label-capsule text-label-capsule text-status-badge-text uppercase">分享立享 9 折</span>
+</div>
+</div>
+<!-- Product Title -->
+<h1 class="font-headline-lg text-headline-lg text-text-primary mt-space-xs leading-snug">
+      PicklePro 碳纤维轻量进阶球拍 Aero Pro (大甜区/减震减重)
+    </h1>
+<!-- Core Badges Carousel -->
+<div class="flex flex-wrap gap-space-xs mt-space-sm">
+<span class="inline-flex items-center px-space-sm h-6 rounded-full bg-surface-container text-text-secondary font-label-badge text-label-badge">
+        T700原装碳纤维
+      </span>
+<span class="inline-flex items-center px-space-sm h-6 rounded-full bg-surface-tint-mint text-status-badge-text font-label-badge text-label-badge">
+        7.8 oz 黄金重量
+      </span>
+<span class="inline-flex items-center px-space-sm h-6 rounded-full bg-surface-container text-text-secondary font-label-badge text-label-badge">
+        聚丙烯蜂窝芯
+      </span>
+<span class="inline-flex items-center px-space-sm h-6 rounded-full bg-status-badge-bg text-status-badge-text font-label-badge text-label-badge">
+        高颜值出片
+      </span>
+</div>
+<!-- Referral Perk Banner -->
+<div class="mt-space-md rounded-DEFAULT bg-gradient-to-r from-accent-banner-from/60 to-accent-banner-to/80 p-space-md flex items-start space-x-space-xs">
+<div class="w-6 h-6 rounded-full bg-primary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[15px] text-on-primary-container" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<p class="font-body-sm text-body-sm text-status-badge-text leading-tight">
+<span class="font-bold">好友激励返利：</span>好友通过你的分享下单并支付成功后，你可获得本店 9 折专属无门槛优惠券。
+      </p>
+</div>
+</div>
+<!-- SKU Selector Trigger Bar -->
+<div class="mt-space-md bg-surface-card rounded-DEFAULT p-space-md shadow-sm">
+<button class="w-full flex items-center justify-between text-left active:opacity-80 transition-opacity" onclick="toggleSkuModal(true)">
+<div class="flex items-center space-x-space-sm">
+<span class="font-label-badge text-label-badge text-text-tertiary">已选规格</span>
+<span class="font-headline-sm text-headline-sm text-text-primary" id="selectedSkuSummary">曜石黑 · 16mm 厚度 · 1件</span>
+</div>
+<div class="flex items-center text-text-tertiary">
+<span class="font-body-sm text-body-sm mr-1">修改</span>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</div>
+</button>
+</div>
+<!-- Technical Spec Parameters Section -->
+<div class="mt-space-md bg-surface-card rounded-DEFAULT p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center space-x-space-xs">
+<div class="w-2 h-4 rounded-full bg-brand-accent-green"></div>
+<h2 class="font-headline-md text-headline-md text-text-primary">装备技术参数</h2>
+</div>
+<span class="font-label-capsule text-label-capsule text-primary bg-surface-tint-green px-2 py-0.5 rounded-full font-bold">PRO LEVEL</span>
+</div>
+<div class="rounded-DEFAULT bg-surface-container-low overflow-hidden">
+<div class="flex items-center px-space-md py-space-sm bg-surface-container/60">
+<span class="w-28 shrink-0 font-body-sm text-body-sm text-text-secondary">拍面材质</span>
+<span class="font-body-sm text-body-sm text-text-primary font-medium">T700 摩擦颗粒原生碳纤维</span>
+</div>
+<div class="flex items-center px-space-md py-space-sm bg-surface-container-lowest">
+<span class="w-28 shrink-0 font-body-sm text-body-sm text-text-secondary">内芯结构</span>
+<span class="font-body-sm text-body-sm text-text-primary font-medium">16mm 聚丙烯蜂窝 (Honeycomb)</span>
+</div>
+<div class="flex items-center px-space-md py-space-sm bg-surface-container/60">
+<span class="w-28 shrink-0 font-body-sm text-body-sm text-text-secondary">拍身重量</span>
+<span class="font-body-sm text-body-sm text-text-primary font-medium">7.8 oz (约 221g 轻量配重)</span>
+</div>
+<div class="flex items-center px-space-md py-space-sm bg-surface-container-lowest">
+<span class="w-28 shrink-0 font-body-sm text-body-sm text-text-secondary">握把周长</span>
+<span class="font-body-sm text-body-sm text-text-primary font-medium">4.25 英寸 (吸汗减震防滑缠带)</span>
+</div>
+<div class="flex items-center px-space-md py-space-sm bg-surface-container/60">
+<span class="w-28 shrink-0 font-body-sm text-body-sm text-text-secondary">适用水平</span>
+<span class="font-body-sm text-body-sm text-text-primary font-medium">新手进阶 / 中高级对抗 / 控球型</span>
+</div>
+<div class="flex items-center px-space-md py-space-sm bg-surface-container-lowest">
+<span class="w-28 shrink-0 font-body-sm text-body-sm text-text-secondary">认证标准</span>
+<span class="font-body-sm text-body-sm text-text-primary font-semibold text-primary">USAPA 国际匹克球赛事认证</span>
+</div>
+</div>
+</div>
+<!-- Visual Craftsmanship & Feature Deep Dive -->
+<div class="mt-space-md bg-surface-card rounded-DEFAULT p-space-lg shadow-sm flex flex-col space-y-space-lg">
+<div class="flex items-center space-x-space-xs">
+<div class="w-2 h-4 rounded-full bg-brand-accent-green"></div>
+<h2 class="font-headline-md text-headline-md text-text-primary">实拍图解与核心科技</h2>
+</div>
+<!-- Feature 1: Honeycomb Core Diagram -->
+<div class="flex flex-col rounded-DEFAULT overflow-hidden bg-surface-container-low">
+<div class="relative w-full h-48 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="3D engineering cutaway diagram illustrating the interior layers of a premium pickleball paddle. Showing raw woven black T700 carbon fiber surface with a micro-texture finish, bonded to an electric lime and translucent polypropylene honeycomb dampening core in high precision detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy4TUVIuERsFE3b2cLixeunwgw74efDgOfzRFEjS4TR9-x9zkkzUYkiY_OykrBuMZnU_A6CEsoCvCw3KK0ffZ55wb5wBhYQZrcaar6EjFKLrOtonfJNy71Go4vPzAs6nLXM0sqbaZB9QyPbPWT_O967msvj5cWEEbvLsEcS5HjZ8fSmDxJrRbe9_QMwJDDh6Qmt46LpyiQ1G2XaXMhajqtYG9saOOI5YK9UWooHpWk"/>
+<span class="absolute bottom-space-xs left-space-xs px-2 py-0.5 rounded-full bg-inverse-surface/75 text-inverse-on-surface font-label-capsule text-label-capsule">
+          核心解构图
+        </span>
+</div>
+<div class="p-space-md">
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">16mm 蜂窝减震芯 · 扩大甜蜜区</h3>
+<p class="font-body-sm text-body-sm text-text-secondary mt-1">
+          采用工业级 Polypropylene 蜂窝阻尼，降低击球震颤达 38%，有效防护网球肘，失误边缘球同样能输出稳定回弹。
+        </p>
+</div>
+</div>
+<!-- Feature 2: Lifestyle / Handheld on court -->
+<div class="flex flex-col rounded-DEFAULT overflow-hidden bg-surface-container-low">
+<div class="relative w-full h-52 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Athletic player holding the Aero Pro pickleball paddle ready in ready position on an outdoor sunlit pickleball court. Vibrant energetic modern sport lifestyle framing, soft morning light, stylish pale sports apparel and high dynamic range." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArVFoVwSrUG8WXcXlmcbmSUntXDjpz0UtP8CkkhQ9_aQD8o_0FW2YBu2qI0JdhHahEaS2rQizTLB8liAERWjfc3EXJwrRZBW9UHHTznl593elaZeXAzYDShNjA1sz0LD2mNEFQHoEF8FHP7JFja31UGgcXvWpEHGTK0PDq_Rugaw3NOh_PNfOer6M_N3p2PlzseIESuDibmUCTFpSnn8vXj55Rx5SuJRuJN7DSvUdN"/>
+<span class="absolute bottom-space-xs left-space-xs px-2 py-0.5 rounded-full bg-inverse-surface/75 text-inverse-on-surface font-label-capsule text-label-capsule">
+          实战持拍体验
+        </span>
+</div>
+<div class="p-space-md">
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">T700 原生摩擦颗粒 · 极强旋球掌控</h3>
+<p class="font-body-sm text-body-sm text-text-secondary mt-1">
+          热压碳纤维工艺形成微观凹凸触球面，在截击与快节奏过网时提供高达 1850 RPM 的旋转转速，落点更具压迫感。
+        </p>
+</div>
+</div>
+</div>
+<!-- Compliance Statement -->
+<div class="mt-space-lg mb-space-md px-space-sm text-center">
+<p class="font-body-sm text-body-sm text-text-tertiary leading-relaxed">
+      参数与展示信息由运营维护，仅供参考。实物以收到商品为准。<br/>
+      质保承诺：官方正品保证 · 7天无理由退换 · 180天拍体质保
+    </p>
+</div>
+<!-- Fixed Bottom Action Bar -->
+<div class="fixed bottom-0 inset-x-0 z-40 bg-surface-card/95 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.06)] pb-safe">
+<div class="h-16 px-space-lg flex items-center justify-between gap-space-sm">
+<!-- Left Utility Actions: Service & Wishlist -->
+<div class="flex items-center space-x-space-md">
+<button class="flex flex-col items-center justify-center w-11 h-11 text-text-secondary active:scale-90 transition-transform" onclick="triggerServiceToast()">
+<span class="material-symbols-outlined text-[22px]">support_agent</span>
+<span class="font-tabbar-label text-tabbar-label mt-0.5">客服</span>
+</button>
+<button class="flex flex-col items-center justify-center w-11 h-11 text-text-secondary active:scale-90 transition-transform relative" id="dockFavBtn" onclick="toggleFavorite()">
+<span class="material-symbols-outlined text-[22px]" id="dockFavIcon">favorite_border</span>
+<span class="font-tabbar-label text-tabbar-label mt-0.5" id="favCount">482</span>
+</button>
+</div>
+<!-- Right Split Action Buttons -->
+<div class="flex-1 flex items-center space-x-space-sm min-w-0">
+<!-- Share with 10% Off -->
+<button class="flex-1 h-11 rounded-full bg-surface-tint-green text-status-badge-text font-headline-sm text-headline-sm font-semibold flex items-center justify-center active:scale-95 transition-transform shadow-sm truncate" onclick="triggerShareSheet()">
+<span class="material-symbols-outlined text-[17px] mr-1">share</span>
+<span>分享赚折扣</span>
+</button>
+<!-- Buy Now Primary CTA -->
+<button class="flex-1 h-11 rounded-full bg-primary-container text-on-primary-container font-headline-sm text-headline-sm font-bold flex items-center justify-center active:scale-95 transition-transform shadow-md truncate" onclick="toggleSkuModal(true)">
+<span>立即购买</span>
+</button>
+</div>
+</div>
+</div>
+<!-- SKU Half-Screen Drawer / Bottom Sheet Modal -->
+<div class="fixed inset-0 z-50 bg-text-primary/45 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 flex flex-col justify-end" id="skuModalBackdrop">
+<div class="w-full bg-surface-card rounded-t-lg p-space-lg flex flex-col transform translate-y-full transition-transform duration-300 max-h-[751px] overflow-y-auto pb-safe" id="skuModalContent">
+<!-- Header Row with Product Summary & Close -->
+<div class="flex items-start justify-between pb-space-md border-b-0">
+<div class="flex items-center space-x-space-md">
+<div class="w-20 h-20 rounded-DEFAULT bg-surface-container overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close up product thumbnail of the obsidian black pickleball paddle Aero Pro with electric neon line details." id="skuImageThumb" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBulI7hCqJ8CPqMzF0xlneL283E3LGo5k2ujmTUhVHSiG0vRwM0hpMeYXvNw595BHdzquTikm3_i51dYONzfPfp51fwmLBE1mfU1afwG9eP-KOnv7pkxIY27ebB0tfkN48XEoIvq0uvswNydoVF1UbmXC49HntDw5dKrqB5XKo9t3m7P3MF7nlv2krjEPH67iPjy0Jw6eE2kEOAnNVsx85GJSjZNXvy9nwMzfyaRhLw"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-baseline space-x-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">¥</span>
+<span class="font-headline-lg text-headline-lg text-text-primary font-extrabold" id="skuSelectedPrice">499</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-secondary mt-0.5">库存：充足 (剩余 48 件)</span>
+<span class="font-label-badge text-label-badge text-primary mt-1" id="skuInlineLabel">已选：曜石黑 / 16mm 厚度</span>
+</div>
+</div>
+<button aria-label="关闭" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-text-secondary active:scale-90 transition-transform" onclick="toggleSkuModal(false)">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Color Variant Selection -->
+<div class="mt-space-md">
+<h4 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-space-sm">配色系列</h4>
+<div class="flex flex-wrap gap-space-sm" id="colorOptionGroup">
+<button class="sku-color-pill active-sku px-space-md h-9 rounded-full bg-primary-container text-on-primary-container font-headline-sm text-headline-sm font-semibold flex items-center space-x-1 transition-all" onclick="selectColor('曜石黑', 499, this)">
+<span class="w-3 h-3 rounded-full bg-text-primary inline-block mr-1"></span>
+<span>曜石黑</span>
+</button>
+<button class="sku-color-pill px-space-md h-9 rounded-full bg-surface-container text-text-primary font-headline-sm text-headline-sm font-normal flex items-center space-x-1 transition-all" onclick="selectColor('极光绿', 529, this)">
+<span class="w-3 h-3 rounded-full bg-brand-accent-green inline-block mr-1"></span>
+<span>极光绿</span>
+</button>
+<button class="sku-color-pill px-space-md h-9 rounded-full bg-surface-container text-text-primary font-headline-sm text-headline-sm font-normal flex items-center space-x-1 transition-all" onclick="selectColor('冰霜白限量款', 559, this)">
+<span class="w-3 h-3 rounded-full bg-inverse-on-surface border inline-block mr-1"></span>
+<span>冰霜白 (限量版)</span>
+</button>
+</div>
+</div>
+<!-- Thickness Spec Selection -->
+<div class="mt-space-md">
+<h4 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-space-sm">拍芯厚度 (蜂窝层)</h4>
+<div class="flex flex-wrap gap-space-sm" id="thicknessOptionGroup">
+<button class="sku-thick-pill active-sku px-space-md h-9 rounded-full bg-primary-container text-on-primary-container font-headline-sm text-headline-sm font-semibold transition-all" onclick="selectThickness('16mm 厚度 (控球减震)', this)">
+            16mm 厚度 (控球减震·主推)
+          </button>
+<button class="sku-thick-pill px-space-md h-9 rounded-full bg-surface-container text-text-primary font-headline-sm text-headline-sm font-normal transition-all" onclick="selectThickness('13mm 厚度 (强爆发进攻)', this)">
+            13mm 厚度 (暴力反击)
+          </button>
+</div>
+</div>
+<!-- Quantity Stepper -->
+<div class="mt-space-lg flex items-center justify-between pb-space-lg">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-text-primary font-bold">购买数量</span>
+<span class="font-body-sm text-body-sm text-text-tertiary">每人限购 2 支</span>
+</div>
+<div class="flex items-center space-x-space-xs bg-surface-container rounded-full p-1">
+<button class="w-8 h-8 rounded-full bg-surface-card flex items-center justify-center text-text-primary shadow-sm active:scale-90 transition-transform" onclick="stepQuantity(-1)">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<span class="w-9 text-center font-headline-md text-headline-md font-bold text-text-primary" id="quantityVal">1</span>
+<button class="w-8 h-8 rounded-full bg-surface-card flex items-center justify-center text-text-primary shadow-sm active:scale-90 transition-transform" onclick="stepQuantity(1)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Sheet CTA -->
+<div class="pt-space-sm">
+<button class="w-full h-12 rounded-full bg-primary-container text-on-primary-container font-headline-md text-headline-md font-bold flex items-center justify-center active:scale-95 transition-transform shadow-md" onclick="confirmOrder()">
+          确定规格 · 立即结算
+        </button>
+</div>
+</div>
+</div>
+<!-- Micro Notification Toast -->
+<div class="fixed top-16 inset-x-0 mx-auto w-fit max-w-[85vw] px-space-lg py-space-sm rounded-full bg-inverse-surface/90 text-inverse-on-surface backdrop-blur-md shadow-lg font-headline-sm text-headline-sm flex items-center space-x-space-xs z-50 opacity-0 pointer-events-none transition-all duration-200 transform -translate-y-2" id="toastNotification">
+<span class="material-symbols-outlined text-brand-accent-green text-[18px]" id="toastIcon">check_circle</span>
+<span id="toastMsg">已完成操作</span>
+</div>
+</div>
+<script>
+  let currentSelection = {
+    color: '曜石黑',
+    price: 499,
+    thickness: '16mm 厚度',
+    quantity: 1,
+    isFavorited: false,
+    favCount: 482
+  };
+
+  function showToast(message, iconName = 'check_circle') {
+    const toast = document.getElementById('toastNotification');
+    const msgEl = document.getElementById('toastMsg');
+    const iconEl = document.getElementById('toastIcon');
+    if (!toast || !msgEl) return;
+    
+    msgEl.innerText = message;
+    if (iconEl) iconEl.innerText = iconName;
+    
+    toast.classList.remove('opacity-0', 'pointer-events-none', '-translate-y-2');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    
+    setTimeout(() => {
+      toast.classList.remove('opacity-100', 'translate-y-0');
+      toast.classList.add('opacity-0', 'pointer-events-none', '-translate-y-2');
+    }, 2200);
+  }
+
+  function toggleSkuModal(show) {
+    const backdrop = document.getElementById('skuModalBackdrop');
+    const content = document.getElementById('skuModalContent');
+    if (!backdrop || !content) return;
+
+    if (show) {
+      backdrop.classList.remove('opacity-0', 'pointer-events-none');
+      backdrop.classList.add('opacity-100');
+      content.classList.remove('translate-y-full');
+      content.classList.add('translate-y-0');
+    } else {
+      backdrop.classList.add('opacity-0', 'pointer-events-none');
+      backdrop.classList.remove('opacity-100');
+      content.classList.add('translate-y-full');
+      content.classList.remove('translate-y-0');
+    }
+  }
+
+  function selectColor(colorName, price, buttonEl) {
+    currentSelection.color = colorName;
+    currentSelection.price = price;
+
+    document.querySelectorAll('.sku-color-pill').forEach(btn => {
+      btn.className = 'sku-color-pill px-space-md h-9 rounded-full bg-surface-container text-text-primary font-headline-sm text-headline-sm font-normal flex items-center space-x-1 transition-all';
+    });
+    buttonEl.className = 'sku-color-pill active-sku px-space-md h-9 rounded-full bg-primary-container text-on-primary-container font-headline-sm text-headline-sm font-semibold flex items-center space-x-1 transition-all';
+
+    updateSkuDisplay();
+  }
+
+  function selectThickness(thickText, buttonEl) {
+    currentSelection.thickness = thickText.split(' ')[0];
+
+    document.querySelectorAll('.sku-thick-pill').forEach(btn => {
+      btn.className = 'sku-thick-pill px-space-md h-9 rounded-full bg-surface-container text-text-primary font-headline-sm text-headline-sm font-normal transition-all';
+    });
+    buttonEl.className = 'sku-thick-pill active-sku px-space-md h-9 rounded-full bg-primary-container text-on-primary-container font-headline-sm text-headline-sm font-semibold transition-all';
+
+    updateSkuDisplay();
+  }
+
+  function stepQuantity(delta) {
+    let nextVal = currentSelection.quantity + delta;
+    if (nextVal < 1) nextVal = 1;
+    if (nextVal > 2) {
+      showToast('限购 2 支，留给更多球友吧', 'info');
+      return;
+    }
+    currentSelection.quantity = nextVal;
+    document.getElementById('quantityVal').innerText = nextVal;
+    updateSkuDisplay();
+  }
+
+  function updateSkuDisplay() {
+    const summaryText = `${currentSelection.color} · ${currentSelection.thickness} · ${currentSelection.quantity}件`;
+    const summaryEl = document.getElementById('selectedSkuSummary');
+    const inlineLabel = document.getElementById('skuInlineLabel');
+    const priceEl = document.getElementById('skuSelectedPrice');
+
+    if (summaryEl) summaryEl.innerText = summaryText;
+    if (inlineLabel) inlineLabel.innerText = `已选：${currentSelection.color} / ${currentSelection.thickness} / ${currentSelection.quantity}件`;
+    if (priceEl) priceEl.innerText = currentSelection.price * currentSelection.quantity;
+  }
+
+  function toggleFavorite() {
+    currentSelection.isFavorited = !currentSelection.isFavorited;
+    const countEl = document.getElementById('favCount');
+    const dockIcon = document.getElementById('dockFavIcon');
+    const quickIcon = document.getElementById('quickFavIcon');
+
+    if (currentSelection.isFavorited) {
+      currentSelection.favCount += 1;
+      dockIcon.innerText = 'favorite';
+      dockIcon.classList.add('text-error');
+      dockIcon.style.fontVariationSettings = "'FILL' 1";
+      if (quickIcon) {
+        quickIcon.innerText = 'favorite';
+        quickIcon.classList.add('text-error');
+        quickIcon.style.fontVariationSettings = "'FILL' 1";
+      }
+      showToast('已加入我的装备心愿单 ❤️');
+    } else {
+      currentSelection.favCount -= 1;
+      dockIcon.innerText = 'favorite_border';
+      dockIcon.classList.remove('text-error');
+      dockIcon.style.fontVariationSettings = "'FILL' 0";
+      if (quickIcon) {
+        quickIcon.innerText = 'favorite';
+        quickIcon.classList.remove('text-error');
+        quickIcon.style.fontVariationSettings = "'FILL' 0";
+      }
+      showToast('已取消收藏');
+    }
+    countEl.innerText = currentSelection.favCount;
+  }
+
+  function triggerServiceToast() {
+    showToast('官方匹克球装备专家正在接入...', 'support_agent');
+  }
+
+  function triggerShareSheet() {
+    showToast('专属优惠口令已复制！分享好友立减 10%', 'share');
+  }
+
+  function confirmOrder() {
+    toggleSkuModal(false);
+    showToast(`正在跳转微信支付 ¥${currentSelection.price * currentSelection.quantity} ...`, 'shopping_bag');
+  }
+
+  // Quick Fav button listener
+  document.getElementById('quickFavBtn')?.addEventListener('click', toggleFavorite);
+  document.getElementById('skuModalBackdrop')?.addEventListener('click', (e) => {
+    if (e.target.id === 'skuModalBackdrop') {
+      toggleSkuModal(false);
+    }
+  });
+</script></main></body></html>

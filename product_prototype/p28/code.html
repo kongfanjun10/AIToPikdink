@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "accent-banner-to": "#E8FBE1", "surface-container-high": "#e7e9e2", "on-surface": "#191c18", "outline": "#707a64", "on-error": "#ffffff", "text-secondary": "#6A7268", "surface-tint": "#396a00", "surface-dim": "#d9dbd4", "status-badge-bg": "#E9F8D6", "text-tertiary": "#9CA49A", "on-primary": "#ffffff", "rating-green": "#2F9E18", "brand-accent-green": "#76D11B", "surface-container-highest": "#e1e3dc", "on-primary-fixed": "#0d2000", "status-badge-text": "#1E3A1A", "error-container": "#ffdad6", "primary-container": "#8ae62c", "text-primary": "#111410", "on-tertiary": "#ffffff", "surface-container": "#edefe8", "inverse-on-surface": "#f0f1ea", "primary": "#396a00", "secondary-container": "#c7e9bb", "secondary-fixed-dim": "#aed0a3", "on-secondary-container": "#4c6a45", "on-primary-container": "#356300", "tertiary": "#376b00", "inverse-primary": "#82dd21", "on-secondary-fixed-variant": "#314e2c", "inverse-surface": "#2e312d", "background": "#f9faf3", "border-subtle": "#EBF0E8", "surface-tint-mint": "#DDF9E6", "tertiary-container": "#89e634", "accent-banner-from": "#D5F97E", "on-secondary": "#ffffff", "primary-fixed": "#9dfb41", "surface": "#f9faf3", "surface-canvas": "#F7F9F6", "surface-tint-green": "#EBFCD8", "on-error-container": "#93000a", "on-tertiary-fixed-variant": "#285000", "tertiary-fixed-dim": "#81dd2a", "surface-variant": "#e1e3dc", "surface-container-lowest": "#ffffff", "on-primary-fixed-variant": "#2a5000", "surface-card": "#FFFFFF", "on-surface-variant": "#404a36", "on-background": "#191c18", "on-tertiary-container": "#336300", "tertiary-fixed": "#9cfb48", "secondary-fixed": "#c9ecbe", "secondary": "#486641", "surface-container-low": "#f3f4ed", "surface-bright": "#f9faf3", "outline-variant": "#c0cab0", "primary-fixed-dim": "#82dd21", "on-tertiary-fixed": "#0d2000", "on-secondary-fixed": "#052105", "error": "#ba1a1a" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "margin": "1rem", "margin-detail": "1.25rem", "gutter-waterfall": "0.5rem", "space-sm": "0.5rem", "space-xl": "1.25rem", "space-2xl": "1.5rem", "space-md": "0.75rem", "space-xxs": "0.125rem", "gutter": "0.75rem", "space-lg": "1rem" }, "fontFamily": { "display-hero": [ "Plus Jakarta Sans" ], "tabbar-label": [ "Inter" ], "body-md": [ "Plus Jakarta Sans" ], "label-badge": [ "Inter" ], "body-sm": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ], "label-capsule": [ "Inter" ], "headline-md": [ "Plus Jakarta Sans" ], "headline-sm": [ "Plus Jakarta Sans" ], "body-lg": [ "Plus Jakarta Sans" ] }, "fontSize": { "display-hero": [ "26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" } ], "tabbar-label": [ "10px", { "lineHeight": "14px", "fontWeight": "600" } ], "body-md": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "label-badge": [ "12px", { "lineHeight": "16px", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "headline-lg": [ "20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "label-capsule": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" } ], "headline-md": [ "17px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "headline-sm": [ "15px", { "lineHeight": "22px", "fontWeight": "600" } ], "body-lg": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface-canvas font-body-md text-body-md text-text-primary flex flex-col min-h-screen selection:bg-primary-container selection:text-status-badge-text"><header class="fixed top-0 w-full z-50 bg-surface-canvas/90 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-14 px-margin flex items-center relative"><div class="flex items-center"><button aria-label="返回" class="w-11 h-11 -ml-space-xs rounded-full flex items-center justify-center text-text-primary active:scale-95 active:bg-surface-container transition-all" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span></button></div><div class="absolute left-1/2 -translate-x-1/2 text-center pointer-events-none max-w-[160px] truncate"><h1 class="font-headline-md text-headline-md text-text-primary tracking-tight">Community Home</h1></div><div aria-hidden="true" class="ml-auto w-[105px] h-11 shrink-0 flex items-center justify-end pointer-events-none"></div></div></header><main class="flex flex-col relative w-full pt-14 pb-safe bg-surface-canvas min-h-screen"><div class="flex flex-col w-full pb-20">
+<!-- Top Community Portal & Action Area -->
+<section class="px-margin pt-space-md flex flex-col gap-space-md">
+<!-- Highlight Banner / Weekly Points Hero -->
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-accent-banner-from via-primary-container to-accent-banner-to p-space-lg shadow-sm">
+<div class="relative z-10 flex items-center justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs mb-space-xxs">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-status-badge-text text-primary-fixed text-tabbar-label font-label-capsule tracking-wider">
+              HOT WEEKLY
+            </span>
+<span class="font-label-capsule text-label-capsule text-status-badge-text opacity-80">S4 赛季争霸中</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-status-badge-text font-extrabold flex items-center gap-space-xs">
+            周积分排位榜
+            <span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</h2>
+<p class="font-body-sm text-body-sm text-status-badge-text/80 mt-space-xxs">发帖获赞互动可得专属积分勋章与品牌球拍</p>
+</div>
+<div class="w-14 h-14 rounded-2xl bg-surface-card/60 backdrop-blur-md flex items-center justify-center text-status-badge-text shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[32px] text-primary" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
+</div>
+</div>
+<!-- Background subtle decorative pattern -->
+<div class="absolute -right-6 -bottom-6 w-28 h-28 rounded-full bg-surface-card/20 pointer-events-none blur-xl"></div>
+</div>
+<!-- Quick Entry Split Row & Post Trigger -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-surface-card p-space-md rounded-2xl shadow-sm flex items-center gap-space-md active:scale-[0.98] transition-transform">
+<div class="w-11 h-11 rounded-xl bg-surface-tint-mint flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[24px]">groups</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-text-primary truncate">同城社群圈</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">12 个活跃圈子</span>
+</div>
+</div>
+<div class="bg-surface-card p-space-md rounded-2xl shadow-sm flex items-center gap-space-md active:scale-[0.98] transition-transform">
+<div class="w-11 h-11 rounded-xl bg-surface-tint-green flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[24px]">drafts</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-text-primary truncate">投稿与草稿</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">2 篇待发内容</span>
+</div>
+</div>
+</div>
+<!-- Quick Publish Trigger Bar -->
+<div class="w-full bg-surface-card rounded-2xl p-space-sm shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm pl-space-xs">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-text-secondary">
+<span class="material-symbols-outlined text-[20px]">edit_note</span>
+</div>
+<span class="font-body-md text-body-md text-text-tertiary">记录今天的打球战报与心得...</span>
+</div>
+<button class="px-space-lg h-11 rounded-full bg-primary-container text-status-badge-text font-headline-sm text-headline-sm flex items-center gap-space-xs shadow-[0_4px_14px_rgba(138,230,44,0.4)] active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'wght' 700;">add</span>
+<span>发帖</span>
+</button>
+</div>
+</section>
+<!-- Horizontal Filter Pills (Sticky-friendly feeling) -->
+<nav class="w-full overflow-x-auto py-space-md px-margin flex items-center gap-space-xs no-scrollbar">
+<button class="px-space-md h-9 rounded-full bg-primary-container text-status-badge-text font-label-badge text-label-badge whitespace-nowrap shadow-sm">
+      全部
+    </button>
+<button class="px-space-md h-9 rounded-full bg-surface-card text-text-secondary font-label-badge text-label-badge whitespace-nowrap active:bg-surface-container transition-colors">
+      动态热帖
+    </button>
+<button class="px-space-md h-9 rounded-full bg-surface-card text-text-secondary font-label-badge text-label-badge whitespace-nowrap active:bg-surface-container transition-colors">
+      新手上路
+    </button>
+<button class="px-space-md h-9 rounded-full bg-surface-card text-text-secondary font-label-badge text-label-badge whitespace-nowrap active:bg-surface-container transition-colors">
+      装备测评
+    </button>
+<button class="px-space-md h-9 rounded-full bg-surface-card text-text-secondary font-label-badge text-label-badge whitespace-nowrap active:bg-surface-container transition-colors">
+      约球战报
+    </button>
+<button class="px-space-md h-9 rounded-full bg-surface-card text-text-secondary font-label-badge text-label-badge whitespace-nowrap active:bg-surface-container transition-colors">
+      达人精选
+    </button>
+</nav>
+<!-- Feed Post 1: Multi-Photo Lifestyle & Match Report -->
+<article class="mx-margin mb-space-md bg-surface-card rounded-2xl p-space-lg shadow-sm flex flex-col">
+<!-- Header -->
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-md">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover" data-alt="A portrait photograph of a fashionable Asian woman wearing a sport visor and tennis outfit holding a modern green pickleball paddle, soft natural stadium lighting, modern clean style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5wKh6M5HAIcip2Y5EBi3JZSTjj5GgHcPU10vwSJQzWxNGtwkbrVDF1OWJ6lxTv1oAlDoEChehEWrnF1FTuats1qR4uHIGPIBD3PP0_1qVrmHO0LAZgKKGeTHgkWxKxHk6W6-419X90rlK6j00QyDUifWHtX8oehKLdbC7O-BEUlZhv4H77JyyayoccUCEmOwWLufe-AkQ2zrdYWhsajeQH9AOpdaMTXr2G17c8dhi"/>
+<span class="absolute -bottom-1 -right-1 px-1 py-0.2 bg-primary text-on-primary font-tabbar-label text-tabbar-label rounded-full">
+            DUPR 2.8
+          </span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-text-primary">徐汇匹克女孩_Lyn</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-tertiary">28分钟前 · 上海西岸彩虹球馆</span>
+</div>
+</div>
+<button class="h-8 px-space-md rounded-full bg-surface-tint-green text-status-badge-text font-label-capsule text-label-capsule active:scale-95 transition-all">
+        + 关注
+      </button>
+</div>
+<!-- Content Text -->
+<p class="font-body-lg text-body-lg text-text-primary mb-space-sm leading-relaxed">
+      今天在西岸彩虹球馆打满 2 小时！第一次打出完美的网前凌空截击得分，新入手的 Aero Pro 拍子真香，大甜区容错率太顶了～周末还有约球的球友吗？🏓✨
+    </p>
+<!-- Hashtags -->
+<div class="flex flex-wrap gap-space-xs mb-space-md">
+<span class="px-2 py-0.5 rounded-md bg-surface-container text-primary font-label-badge text-label-badge">#彩虹球场打卡</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container text-primary font-label-badge text-label-badge">#AeroPro评测</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container text-primary font-label-badge text-label-badge">#网前截击</span>
+</div>
+<!-- 3-Photo Row -->
+<div class="grid grid-cols-3 gap-space-xs rounded-xl overflow-hidden mb-space-md">
+<div class="aspect-square w-full">
+<img class="w-full h-full object-cover" data-alt="Bright modern indoor pickleball court with rainbow colorful court surface marking and lime green pickleball balls, crisp clean daylight lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBySIjznSsoBupn_0Bw_zRmquxNynjZm47rw2Ph8DqsXjcEo9FMgLReAs63aPdDONSE3QneHjeUAQeX7cC5SwLLcCxTQcBfSaICms25BQajsQXKolhdVf2WfxintCfhI4kCE3D5G9ArSlOFfOx0S6z8bicBJsD3Z537u9ZNv1gLTBCeO9ivDSWuguNgwlQs-iXXeBsbHLqQQt8_zysV2bEBG36jUf_sM1HmAKgJfuWg"/>
+</div>
+<div class="aspect-square w-full">
+<img class="w-full h-full object-cover" data-alt="Close up shot of a stylish athletic girl with bright smiling expression wearing athletic cap holding a neon green pickleball paddle inside indoor court" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQU17HsJsBRrjTMf6Cm1k1dPdUspB-1bGyt8oATmHzo9BHNaPdCEa318SNpfSPzufsmgpjZk5jngYXh3eXfhUcumKyxQf-PKr-v3YYQza1PWmMQRJ_xL5fPXkPaFSHrgjBqGcxPbRWSfjUtlSWvP9A20mHKkBCihlmoMUwNzsy7csdjFX3De_ZjBvAxBpt5aKtHM0OeR8-T05k8MmWj-Tv6ZwOAk3U1Ya69KmCotHL"/>
+</div>
+<div class="aspect-square w-full">
+<img class="w-full h-full object-cover" data-alt="Action closeup shot of a neon yellow pickleball ball hitting the sweet spot of a carbon fiber pickleball paddle at the net with dynamic motion blur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ5YtIPpEpOFgpT4rxj44EtofW_xoUxPU6q3vQ73yqtoqv3MfP_oP7iDnTB5LihdEEH0RPK-Fbq-2BdXSmmE9QR3apOW8wGWG_8hYGXDimjMigz-hEvKE3YjfZOFG7UN5pxP1_oFoHVcJ2QxC0rT5Jr2a70CwdlXoihpLxKvKx4AMzNVa7c6_DdMWi2y7qYp2me40dStRNv6v5WBknVunuyWTYpIlrrCtZALq8HPTE"/>
+</div>
+</div>
+<!-- Interactive Metrics Footer -->
+<div class="flex items-center justify-between pt-space-xs text-text-secondary">
+<button class="flex items-center gap-space-xs min-h-[44px] min-w-[44px] px-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">share</span>
+<span class="font-label-badge text-label-badge">24</span>
+</button>
+<button class="flex items-center gap-space-xs min-h-[44px] min-w-[44px] px-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+<span class="font-label-badge text-label-badge">38</span>
+</button>
+<button class="flex items-center gap-space-xs min-h-[44px] min-w-[44px] px-2 text-rating-green active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-label-badge text-label-badge font-bold">186</span>
+</button>
+</div>
+</article>
+<!-- Feed Post 2: Technical Discussion & Video Breakdown -->
+<article class="mx-margin mb-space-md bg-surface-card rounded-2xl p-space-lg shadow-sm flex flex-col">
+<!-- Header -->
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-md">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover" data-alt="A portrait of an experienced male pickleball coach in black sporty polo, confident posture, sunny sports arena background, hyper-realistic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4WcM3B8LeAJVglNYinSojgLR6tkkIR0xP-V-eIamSIDnGSaeY1R_KDsf7DdRLE45J_BbD4Bg-PgxYui__X0NULHIcBlVpAEdpjjEmPnNhhTC3_iVNTQ0_FV2FGrlJZSIjXkZepqXAGKvfNLzRzLvcXsy4MxR0A1TYRJvAtqH07mUM4fyDQD5B9ABefTkoBwmdzCxh7pbDKdD7AvGtWGMUsNg5kuMSgdKdd6jsQ474"/>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-rating-green flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[10px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-text-primary">球场老炮_Tony</span>
+<span class="px-1.5 py-0.5 rounded bg-status-badge-bg text-status-badge-text font-tabbar-label text-tabbar-label font-bold">认证教练</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-tertiary">2小时前 · 教学精选专栏</span>
+</div>
+</div>
+<button class="w-11 h-11 flex items-center justify-center text-text-tertiary active:text-text-primary">
+<span class="material-symbols-outlined text-[22px]">more_horiz</span>
+</button>
+</div>
+<!-- Content Text -->
+<p class="font-body-lg text-body-lg text-text-primary mb-space-sm leading-relaxed">
+      新手问得最多的发球失误：为什么发球总出底线？记住这 3 点：重心前移、手腕锁死、切忌大臂过度向上甩！大家看我这组慢动作分解...
+    </p>
+<!-- Video Preview Banner with Play Overlay -->
+<div class="relative w-full aspect-video rounded-xl overflow-hidden mb-space-md bg-on-surface">
+<img class="w-full h-full object-cover opacity-90" data-alt="Side view instructional photography of a pickleball player executing a low-to-high smooth pickleball underhand serve, slow motion blur effect, crisp court background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXb0CZNilOE4UfAE6rnlFnnUNKODfA9Cu-lJxRH5nvCMv5SV249Ze0dRHgjn-W4RLv6sSrvHmFZASLp_4BVgFkfuOedswDKL13eJKp8yH3yoIpwThYolmyJk-50bUupZVHg4ZX60sn2tLevh_GwR3a4KJq3LdMlc6TF1JABCsYB7NoAtcBgzYWToowEN9D22DajPUGxWCs1nfEdh1WAWX_DOdwB5sBTKZnsVrO5rUz"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/60 via-transparent to-transparent flex items-center justify-center">
+<div class="w-14 h-14 rounded-full bg-primary-container text-status-badge-text flex items-center justify-center shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[32px] ml-1" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-2.5 right-3 px-2 py-0.5 rounded-full bg-on-surface/70 backdrop-blur-md text-surface-container-lowest font-label-capsule text-label-capsule flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span>
+<span>00:45</span>
+</div>
+</div>
+<!-- Interactive Metrics Footer -->
+<div class="flex items-center justify-between pt-space-xs text-text-secondary">
+<button class="flex items-center gap-space-xs min-h-[44px] min-w-[44px] px-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">share</span>
+<span class="font-label-badge text-label-badge">12</span>
+</button>
+<button class="flex items-center gap-space-xs min-h-[44px] min-w-[44px] px-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+<span class="font-label-badge text-label-badge">56</span>
+</button>
+<button class="flex items-center gap-space-xs min-h-[44px] min-w-[44px] px-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+<span class="font-label-badge text-label-badge font-bold">310</span>
+</button>
+</div>
+</article>
+<!-- Feed Post 3: In-Depth Gear Lab Review -->
+<article class="mx-margin mb-space-md bg-surface-card rounded-2xl p-space-lg shadow-sm flex flex-col">
+<!-- Header -->
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-md">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover" data-alt="Modern minimalist studio gear laboratory logo with carbon fiber textures and pickleball motif, clean sharp studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVENYF7uV7VxNYyl3EItbQn3h510ysaqZL42yblvguj0NghCMt_9IHAiFExAiB7xXIp9RX8oxfsyhSwi9CG4Ws6vSgza24FaRa0kUk3cs0Xfwsa7Fj3PkGrOnTAt9QAVzcgdj3NX9jRwz4mP2TwBtjuCv4pFvFVqcfKJmmAHVsuihIytriQKB49hLAEXJxtRxV_yFcBwTfQAvwGwV5vZBH-xTxPgXq-uMqGBZJMLv-"/>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[10px]">science</span>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-text-primary">装备极客实验室</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-tabbar-label text-tabbar-label font-semibold">官方机构</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-tertiary">昨天 19:30 · 深度横评</span>
+</div>
+</div>
+<button class="h-8 px-space-md rounded-full bg-surface-container text-text-primary font-label-capsule text-label-capsule active:scale-95 transition-all">
+        已关注
+      </button>
+</div>
+<!-- Content Text -->
+<p class="font-body-lg text-body-lg text-text-primary mb-space-sm leading-relaxed">
+      2026 最新主流 16mm 蜂窝减震拍横向盲测数据出炉！旋转转速 vs 甜区回弹系数对比表...
+    </p>
+<!-- Comparative Infographic Card -->
+<div class="w-full bg-surface-container-low rounded-xl p-space-md mb-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between border-b-0 pb-space-xs">
+<span class="font-headline-sm text-headline-sm text-text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[18px]">equalizer</span>
+          转速测试与甜区衰减排行 TOP 3
+        </span>
+<span class="font-tabbar-label text-tabbar-label text-text-tertiary">实测 500 次击球</span>
+</div>
+<!-- Mini Chart Bars -->
+<div class="space-y-2 pt-1">
+<div>
+<div class="flex justify-between font-label-badge text-label-badge text-text-primary mb-1">
+<span>Vortex Pro 16mm (碳素T700)</span>
+<span class="text-primary font-bold">2,140 RPM</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-primary-container" style="width: 95%;"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-label-badge text-label-badge text-text-primary mb-1">
+<span>SpinMaster X (芳纶混织)</span>
+<span class="text-text-secondary font-bold">1,980 RPM</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-secondary" style="width: 82%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Metrics Footer -->
+<div class="flex items-center justify-between pt-space-xs text-text-secondary">
+<button class="flex items-center gap-space-xs min-h-[44px] min-w-[44px] px-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">share</span>
+<span class="font-label-badge text-label-badge">45</span>
+</button>
+<button class="flex items-center gap-space-xs min-h-[44px] min-w-[44px] px-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+<span class="font-label-badge text-label-badge">89</span>
+</button>
+<button class="flex items-center gap-space-xs min-h-[44px] min-w-[44px] px-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+<span class="font-label-badge text-label-badge font-bold">520</span>
+</button>
+</div>
+</article>
+<!-- Pull-to-refresh & Load state footer -->
+<div class="py-space-xl flex flex-col items-center justify-center gap-space-xs text-text-tertiary">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-body-sm text-body-sm">已加载最新动态 · 下拉刷新更多</span>
+</div>
+<span class="font-tabbar-label text-tabbar-label">PICKLE HIT COMMUNITY 2026</span>
+</div>
+</div></main></body></html>

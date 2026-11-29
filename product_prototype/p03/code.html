@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "brand-accent-green": "#76D11B", "on-secondary-container": "#4c6a45", "surface-container-highest": "#e1e3dc", "primary": "#396a00", "secondary-fixed": "#c9ecbe", "status-badge-text": "#1E3A1A", "surface-container": "#edefe8", "on-secondary-fixed": "#052105", "error-container": "#ffdad6", "text-primary": "#111410", "primary-container": "#8ae62c", "inverse-on-surface": "#f0f1ea", "on-tertiary": "#ffffff", "text-secondary": "#6A7268", "tertiary-fixed-dim": "#81dd2a", "rating-green": "#2F9E18", "surface-container-lowest": "#ffffff", "secondary-container": "#c7e9bb", "background": "#f9faf3", "surface-tint-green": "#EBFCD8", "on-tertiary-fixed-variant": "#285000", "status-badge-bg": "#E9F8D6", "outline-variant": "#c0cab0", "surface-card": "#FFFFFF", "surface-tint": "#396a00", "inverse-primary": "#82dd21", "secondary-fixed-dim": "#aed0a3", "surface-variant": "#e1e3dc", "tertiary": "#376b00", "surface-canvas": "#F7F9F6", "surface-container-high": "#e7e9e2", "secondary": "#486641", "on-primary-fixed": "#0d2000", "on-surface": "#191c18", "border-subtle": "#EBF0E8", "surface-tint-mint": "#DDF9E6", "surface-container-low": "#f3f4ed", "tertiary-fixed": "#9cfb48", "on-secondary-fixed-variant": "#314e2c", "on-primary-container": "#356300", "outline": "#707a64", "on-primary-fixed-variant": "#2a5000", "surface": "#f9faf3", "primary-fixed": "#9dfb41", "on-error": "#ffffff", "inverse-surface": "#2e312d", "on-tertiary-fixed": "#0d2000", "error": "#ba1a1a", "surface-bright": "#f9faf3", "on-primary": "#ffffff", "tertiary-container": "#89e634", "on-background": "#191c18", "on-error-container": "#93000a", "text-tertiary": "#9CA49A", "accent-banner-to": "#E8FBE1", "primary-fixed-dim": "#82dd21", "on-tertiary-container": "#336300", "surface-dim": "#d9dbd4", "on-secondary": "#ffffff", "on-surface-variant": "#404a36", "accent-banner-from": "#D5F97E" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xxs": "0.125rem", "space-xs": "0.25rem", "space-xl": "1.25rem", "space-2xl": "1.5rem", "gutter": "0.75rem", "space-md": "0.75rem", "space-sm": "0.5rem", "margin-detail": "1.25rem", "space-lg": "1rem", "margin": "1rem", "gutter-waterfall": "0.5rem" }, fontFamily: { "label-badge": ["Inter"], "display-hero": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "tabbar-label": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-capsule": ["Inter"] }, fontSize: { "label-badge": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "display-hero": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-lg": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["15px", { "lineHeight": "22px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "tabbar-label": ["10px", { "lineHeight": "14px", "fontWeight": "600" }], "headline-md": ["17px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-md": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-capsule": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 inset-x-0 z-50 bg-background/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] pt-safe"><div class="h-12 flex items-center justify-between pl-margin pr-[108px]"><button aria-label="返回" class="w-11 h-11 -ml-space-xs flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container active:scale-95 transition-all duration-150" onclick="history.back()"><span class="material-symbols-outlined text-[22px] leading-none select-none">arrow_back_ios_new</span></button><div class="flex-1 min-w-0 text-center px-space-xs"><h1 class="font-headline-md text-headline-md text-text-primary truncate tracking-tight">Tournament Match Center</h1></div><div aria-hidden="true" class="w-11 shrink-0 pointer-events-none"></div></div></header><main class="flex-1 flex flex-col relative w-full pt-12 pb-safe bg-background px-margin-detail"><div class="flex flex-col w-full pb-28">
+<!-- Article Header Meta & Media Hero -->
+<article class="flex flex-col w-full">
+<!-- Hero Image Card with Overlay Meta -->
+<div class="relative w-full rounded-lg overflow-hidden bg-surface-container-high shadow-sm mb-space-lg">
+<img class="w-full h-56 object-cover" data-alt="Exciting professional pickleball tournament finals match scene at high-tech indoor stadium, neon lime-green pickleball court lines, players in dynamic athletic action striking a bright fluorescent perforated ball, energetic crowds cheering in blurred stadium stands, dramatic cinematic arena lighting, crisp hyper-detailed neo-sport aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKg1sBmPCkZ5To3drQDi-kUdWOEJoOQ0DmoWhv_h-YDhx114tVs9qUrFqRY8JEA88dH2QlB0qW5c9WgEKSt5svGpE5K9A89Zr7ROlEXolu62WGJ8Icr7892Y1F8e0Wc2uBFBQ_PL5kE6IDVw4V5dN0-AktXmuMDCJND5xdUAbilxRjvBUD0QvTwqgh_0LjaZxRZ5kp19t2VtemMbvtDgC0Ta4YDfjxkjjqby2U900d"/>
+<!-- Soft Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-text-primary/70 via-text-primary/10 to-transparent pointer-events-none"></div>
+<!-- Category Pill Badge & Live Indicator -->
+<div class="absolute top-space-md left-space-md flex items-center space-x-space-xs">
+<span class="inline-flex items-center px-space-sm py-1 rounded-full bg-primary-container text-status-badge-text font-label-badge text-label-badge shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary mr-1.5 animate-pulse"></span>
+          匹克快讯
+        </span>
+<span class="inline-flex items-center px-space-sm py-1 rounded-full bg-text-primary/60 backdrop-blur-md text-surface font-label-capsule text-label-capsule">
+          WPC 2025
+        </span>
+</div>
+<!-- Photo Caption Float Tag -->
+<div class="absolute bottom-space-md right-space-md flex items-center bg-text-primary/60 backdrop-blur-md px-space-sm py-0.5 rounded-full text-surface text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-[14px] mr-1">photo_camera</span>
+        2025 世界锦标赛现场预演
+      </div>
+</div>
+<!-- Article Headline -->
+<h1 class="font-headline-lg text-headline-lg text-text-primary tracking-tight leading-snug mb-space-md">
+      2025 WPC 匹克球世界锦标赛中国分站赛官宣，业余组报名通道正式开启
+    </h1>
+<!-- Meta Information Row -->
+<div class="flex flex-wrap items-center justify-between text-text-secondary font-body-sm text-body-sm pb-space-md mb-space-lg">
+<div class="flex items-center space-x-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-tint-green flex items-center justify-center text-primary font-bold">
+<span class="material-symbols-outlined text-[18px]">sports_tennis</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-text-primary">赛事组委会</span>
+<span class="text-text-tertiary">发布于 2025-04-12 10:30</span>
+</div>
+</div>
+<div class="flex items-center space-x-space-xs text-text-tertiary bg-surface-container-low px-space-sm py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px]">visibility</span>
+<span>5.4k 阅读</span>
+</div>
+</div>
+<!-- Article Lead / Executive Summary -->
+<div class="p-space-lg rounded-DEFAULT bg-surface-card shadow-sm mb-space-lg">
+<p class="font-body-lg text-body-lg text-text-primary leading-relaxed">
+        作为国际匹克球联合会（WPC）年度最高规格的旗舰洲际赛事，2025 年度 WPC 中国分站赛今日正式公布城市巡回站点与选拔赛程。今年比赛将横跨<strong class="font-semibold text-primary">上海、深圳、成都</strong>三大活力核心赛区，不仅汇聚全球 TOP 排位种子选手，更为广大泛户外运动爱好者首设专属业余晋级积分池！
+      </p>
+</div>
+<!-- Subheading Section -->
+<div class="flex items-center space-x-space-xs mb-space-sm">
+<span class="w-1.5 h-5 rounded-full bg-brand-accent-green"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">赛事亮点与业余积分认证</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+      本次赛事全面接轨 DUPR 官方全球技术评级体系，业余组别分为 2.5–3.0（新生体验组）、3.5（进阶争霸组）以及 4.0+（高能大师组）。无论你是刚刚拿起球拍的周末新秀，还是活跃于各大球馆的常胜搭档，均能在官方裁判体系监督下斩获首批国际积分。
+    </p>
+<!-- Highlighted Quote Box -->
+<div class="relative p-space-lg rounded-DEFAULT bg-surface-tint-green text-status-badge-text mb-space-lg">
+<div class="absolute -top-2.5 right-6 w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-status-badge-text">
+<span class="material-symbols-outlined text-[20px]">format_quote</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-status-badge-text leading-snug mb-1">
+        “让街头与正规赛场无缝链接，每个在球网前挥汗的年轻人都是主角。”
+      </p>
+<span class="font-body-sm text-body-sm text-text-secondary">— WPC 亚太区赛事技术总监</span>
+</div>
+<!-- Inset Image with Caption: Court Layout & Paddle Inspection -->
+<div class="w-full bg-surface-card rounded-DEFAULT overflow-hidden shadow-sm mb-space-lg">
+<img class="w-full h-48 object-cover" data-alt="Top view architectural showcase of international tournament pickleball courts, lime green and racing forest green color blocked playing zones, crisp white kitchen non-volley lines, neatly aligned carbon fiber paddles undergoing precision stiffness inspection on a modern aluminum test bench, clean studio light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYRjDh9Iz18V77Lhm7QUpVyu7sPoBSwn6jaAIAHUD58vBUkJ9pni2ZrGo4tOuN9s9w6wUxI4BbJ22p9Jc1cdfVF-91kqMmVCNhFNwu0wS55klmXWJb9liUc5RggRnxXwcU3RMIMLRCJ9w8Ehs7xyhcRYG1c84Br0UDARHNcFedqAtTpZ0umLBiNd1u7ZXhkG0NBOn4XINQE-LXtVoVtgxkjOqwjXVldX_GWAhlyewT"/>
+<div class="p-space-sm bg-surface-container-low text-text-secondary font-body-sm text-body-sm flex items-center justify-between">
+<span class="truncate">图解：2025 标准比赛球场色块规约与碳纤维拍检标准区</span>
+<span class="material-symbols-outlined text-[16px] text-text-tertiary ml-2 shrink-0">zoom_in</span>
+</div>
+</div>
+<!-- Video Highlight Block -->
+<div class="relative w-full rounded-DEFAULT overflow-hidden shadow-sm mb-space-lg group cursor-pointer" onclick="handleVideoPlay()">
+<img class="w-full h-44 object-cover" data-alt="Action-packed highlight montage preview from previous pickleball international grand prix championship, intense baseline volley rally, neon sports apparel, high speed motion blur on lime pickleball, modern sports broadcast overlay graphics with crisp visual design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuHyd_dFaV0IKTrWa8wvuSg4k1-Dmz34fC6AIzkyEFyXPAvMje9kWSM4des23b972E19nJDlYhjohhd-bIiRe02HRdNq8himONp176AeNf68PskB9VRVQnFFXB8edYsVlkzzA1iI5NyCGtzjRkyAX_f5rfZwXBhX8dErh0mb-JpAW5TlcNQvjBErylEr-PQ75YfdfvzJ5FqtVbJKEB_Ubzyl2vE8clX5xLNb3r5pD2"/>
+<!-- Play Mask -->
+<div class="absolute inset-0 bg-text-primary/40 backdrop-blur-[2px] flex flex-col items-center justify-center transition-all group-hover:bg-text-primary/30">
+<div class="w-14 h-14 rounded-full bg-primary-container flex items-center justify-center text-status-badge-text shadow-lg transform active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[32px] ml-1">play_arrow</span>
+</div>
+<span class="mt-2 text-surface font-headline-sm text-headline-sm tracking-wide">观看预热片：极致攻防瞬间</span>
+</div>
+<!-- Duration Badge -->
+<span class="absolute bottom-space-md right-space-md px-space-sm py-0.5 rounded-full bg-text-primary/75 text-surface font-label-capsule text-label-capsule">
+        02:15
+      </span>
+</div>
+<!-- Registration Bracket Guidelines -->
+<div class="flex items-center space-x-space-xs mb-space-sm">
+<span class="w-1.5 h-5 rounded-full bg-brand-accent-green"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">报名组别与要求细则</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+      所有业余双打及混双项目即日起开放名额锁定，每组限额 64 席。报名者需通过小程序实名认证并提交近半年的体能健康申明：
+    </p>
+<!-- Group Specs Card Grid -->
+<div class="space-y-space-sm mb-space-lg">
+<div class="flex items-center p-space-md rounded-DEFAULT bg-surface-card shadow-sm">
+<div class="w-10 h-10 rounded-full bg-surface-tint-mint flex items-center justify-center text-rating-green font-headline-sm shrink-0 mr-space-md">
+          2.5
+        </div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-text-primary">新手启航组 (Men / Women)</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-tint-green text-status-badge-text font-label-capsule text-label-capsule">尚有余位</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary truncate mt-0.5">适合球龄 3-6 个月，掌握基础定点发球与厨房线防截击</p>
+</div>
+</div>
+<div class="flex items-center p-space-md rounded-DEFAULT bg-surface-card shadow-sm">
+<div class="w-10 h-10 rounded-full bg-surface-tint-green flex items-center justify-center text-primary font-headline-sm shrink-0 mr-space-md">
+          3.5
+        </div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-text-primary">进阶争霸组 (Mixed Doubles)</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-text-secondary font-label-capsule text-label-capsule">名额过半</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary truncate mt-0.5">要求熟练掌握三点击球（Third-shot drop）及战术走位转换</p>
+</div>
+</div>
+<div class="flex items-center p-space-md rounded-DEFAULT bg-surface-card shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-status-badge-text font-headline-sm shrink-0 mr-space-md">
+          4.0+
+        </div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-text-primary">高能大师组 (Open Division)</span>
+<span class="px-2 py-0.5 rounded-full bg-status-badge-bg text-status-badge-text font-label-capsule text-label-capsule">紧张候补</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary truncate mt-0.5">直通全国年终总决赛名额，参与现场网络直播解说席位</p>
+</div>
+</div>
+</div>
+<!-- Official Disclaimer & Source Footnote -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container-low text-text-tertiary font-body-sm text-body-sm space-y-1 mb-space-2xl">
+<div class="flex items-start space-x-1">
+<span class="material-symbols-outlined text-[16px] text-text-secondary shrink-0 mt-0.5">info</span>
+<span>内容来源：国际匹克球联合会官方快讯 · 匹小将编辑团队整理发布</span>
+</div>
+<p class="pl-5 text-on-surface-variant">声明：本文为赛事资讯报道，具体巡回时间排期与选拔规程以现场裁判组及组委会最新公告为准。</p>
+</div>
+<!-- Related News Carousel/Stack Section -->
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center space-x-space-xs">
+<span class="w-1.5 h-4 rounded-full bg-primary"></span>
+<h3 class="font-headline-md text-headline-md text-text-primary">相关赛事推荐</h3>
+</div>
+<button class="font-label-badge text-label-badge text-text-secondary flex items-center hover:text-text-primary">
+        查看全部
+        <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+<div class="space-y-space-md mb-8">
+<!-- Related Card 1 -->
+<div class="flex items-center p-space-md rounded-DEFAULT bg-surface-card shadow-sm active:scale-[0.99] transition-transform cursor-pointer">
+<img class="w-20 h-20 rounded-DEFAULT object-cover shrink-0 mr-space-md" data-alt="Urban trendy outdoor pickleball tournament crowd cheering under sunshine, colorful banner flags, happy young athletes posing with trophy and high-end paddles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVlKMeQ17F1EptqbCu8sJJpec6YSfSanw-kX5-vHdM0otR5l5mE8PNSmB0AAioX-bm5S-VtOjbFvGMPDgO4OflZ7wn94K4aUOQxo8UEKd2w7Pvflf3HLxgHAdGrnk3jsaRQqO-iI4yzIVmHCTBThmzdyC3yvwg3PZyO4Cxt1t25lshp9y0-hEDD5X-6qg-HhdB4ee8UlmIafC3GZkVp6BEHKsWQytl3aiblfsIcDB9"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center space-x-2 mb-1">
+<span class="px-1.5 py-0.5 rounded-full bg-surface-tint-green text-status-badge-text font-label-capsule text-label-capsule">同城赛事</span>
+<span class="text-text-tertiary font-body-sm text-body-sm">4小时前</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary line-clamp-2">
+            2025 大湾区青年匹克球双打精英公开赛今日截榜
+          </h4>
+<div class="flex items-center text-text-tertiary font-body-sm text-body-sm mt-1">
+<span class="material-symbols-outlined text-[14px] mr-1">thumb_up</span>
+<span class="mr-3">412</span>
+<span class="material-symbols-outlined text-[14px] mr-1">chat_bubble</span>
+<span>38</span>
+</div>
+</div>
+</div>
+<!-- Related Card 2 -->
+<div class="flex items-center p-space-md rounded-DEFAULT bg-surface-card shadow-sm active:scale-[0.99] transition-transform cursor-pointer">
+<img class="w-20 h-20 rounded-DEFAULT object-cover shrink-0 mr-space-md" data-alt="Close-up of coach demonstrating the third-shot drop technique on pristine lime green court, professional grip tutorial with action trajectory vector overlays" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZRj9NF3sjDIGjdiCu0-89TxsrAXg1JOPmKqwW68-qeM-VFc_EX7qlxvVDuuZijiM5gvdx4Ln3-ab8MnSVxpxOCrYHeJRk1JckS84J285wjr4dRXQI-AADiLtov_Zm4lbfDLMkjm-LFQhYah_rir1HTF2Pa6joStYp5Vwmgt_NEtwJmkObzCiNLmzsJkAAjcGGw2pyu7dA1q1LxQITg3VF6Ph2xr3xiNLNmUtiOq5x"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center space-x-2 mb-1">
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-high text-text-secondary font-label-capsule text-label-capsule">战术备战</span>
+<span class="text-text-tertiary font-body-sm text-body-sm">昨天</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-text-primary line-clamp-2">
+            大赛破局秘籍：3 个让业余对手措手不及的发球落点拆解
+          </h4>
+<div class="flex items-center text-text-tertiary font-body-sm text-body-sm mt-1">
+<span class="material-symbols-outlined text-[14px] mr-1">thumb_up</span>
+<span class="mr-3">1.2k</span>
+<span class="material-symbols-outlined text-[14px] mr-1">chat_bubble</span>
+<span>104</span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Fixed Floating Bottom Action Bar Dock -->
+<div class="fixed bottom-0 inset-x-0 z-40 bg-surface-card/95 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.06)] px-margin-detail pb-safe pt-2">
+<div class="h-14 flex items-center justify-between gap-space-sm max-w-md mx-auto">
+<!-- Quick Comment Input Bar -->
+<div class="flex-1 flex items-center h-10 px-space-md bg-surface-container-low rounded-full cursor-pointer active:bg-surface-container transition-colors" onclick="openCommentDrawer()">
+<span class="material-symbols-outlined text-text-tertiary text-[18px] mr-2">edit_note</span>
+<span class="text-text-tertiary font-body-sm text-body-sm truncate">聊聊你的备战计划...</span>
+</div>
+<!-- Action Cluster: Like, Comment Count, Bookmark -->
+<div class="flex items-center space-x-1 shrink-0">
+<!-- Interactive Like Button -->
+<button aria-label="点赞" class="min-w-[44px] h-11 px-2 flex flex-col items-center justify-center rounded-full text-text-secondary active:scale-95 transition-all" id="btn-like" onclick="toggleLike()">
+<span class="material-symbols-outlined text-[22px] transition-colors" id="icon-like">favorite</span>
+<span class="font-tabbar-label text-tabbar-label -mt-0.5" id="count-like">328</span>
+</button>
+<!-- Comments Counter Trigger -->
+<button aria-label="查看评论" class="min-w-[44px] h-11 px-2 flex flex-col items-center justify-center rounded-full text-text-secondary active:scale-95 transition-all" onclick="openCommentDrawer()">
+<span class="material-symbols-outlined text-[22px]">mode_comment</span>
+<span class="font-tabbar-label text-tabbar-label -mt-0.5">86</span>
+</button>
+<!-- Prominent Bookmark Button (Lime Tint / Filled State Support) -->
+<button aria-label="收藏" class="min-w-[44px] h-11 px-3 flex items-center justify-center rounded-full bg-primary-container text-status-badge-text font-headline-sm text-headline-sm shadow-sm active:scale-95 transition-all" id="btn-bookmark" onclick="toggleBookmark()">
+<span class="material-symbols-outlined text-[20px] mr-1" id="icon-bookmark">bookmark</span>
+<span class="text-label-badge font-label-badge" id="text-bookmark">收藏</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Interactive Toast Feedback Banner (Hidden by default) -->
+<div class="fixed top-16 inset-x-0 flex justify-center z-50 pointer-events-none opacity-0 transition-opacity duration-300" id="toast-delight">
+<div class="bg-text-primary/90 text-surface px-4 py-2 rounded-full font-label-badge text-label-badge flex items-center space-x-2 shadow-lg backdrop-blur-md">
+<span class="material-symbols-outlined text-brand-accent-green text-[18px]">verified</span>
+<span id="toast-text">已加入赛事收藏夹</span>
+</div>
+</div>
+</div>
+<script>
+  let isLiked = false;
+  let likeCount = 328;
+  let isBookmarked = false;
+
+  function showToast(message) {
+    const toast = document.getElementById('toast-delight');
+    const toastText = document.getElementById('toast-text');
+    if (!toast || !toastText) return;
+    toastText.innerText = message;
+    toast.classList.remove('opacity-0');
+    toast.classList.add('opacity-100');
+    setTimeout(() => {
+      toast.classList.remove('opacity-100');
+      toast.classList.add('opacity-0');
+    }, 2000);
+  }
+
+  function toggleLike() {
+    isLiked = !isLiked;
+    likeCount += isLiked ? 1 : -1;
+    const countEl = document.getElementById('count-like');
+    const iconEl = document.getElementById('icon-like');
+    const btnEl = document.getElementById('btn-like');
+
+    countEl.innerText = likeCount;
+    if (isLiked) {
+      iconEl.style.fontVariationSettings = "'FILL' 1";
+      btnEl.classList.remove('text-text-secondary');
+      btnEl.classList.add('text-error');
+      showToast('感谢为赛事点赞！🔥');
+    } else {
+      iconEl.style.fontVariationSettings = "'FILL' 0";
+      btnEl.classList.remove('text-error');
+      btnEl.classList.add('text-text-secondary');
+    }
+  }
+
+  function toggleBookmark() {
+    isBookmarked = !isBookmarked;
+    const iconEl = document.getElementById('icon-bookmark');
+    const textEl = document.getElementById('text-bookmark');
+    const btnEl = document.getElementById('btn-bookmark');
+
+    if (isBookmarked) {
+      iconEl.style.fontVariationSettings = "'FILL' 1";
+      textEl.innerText = '已收藏';
+      btnEl.classList.remove('bg-primary-container', 'text-status-badge-text');
+      btnEl.classList.add('bg-primary', 'text-on-primary');
+      showToast('已成功收藏至赛事专区 🎾');
+    } else {
+      iconEl.style.fontVariationSettings = "'FILL' 0";
+      textEl.innerText = '收藏';
+      btnEl.classList.remove('bg-primary', 'text-on-primary');
+      btnEl.classList.add('bg-primary-container', 'text-status-badge-text');
+      showToast('已取消收藏');
+    }
+  }
+
+  function handleVideoPlay() {
+    showToast('正在加载锦标赛官方超清片源...');
+  }
+
+  function openCommentDrawer() {
+    showToast('评论区通道已拉起，输入观点吧 💬');
+  }
+</script></main></body></html>

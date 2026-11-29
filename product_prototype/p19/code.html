@@ -1,0 +1,280 @@
+<!DOCTYPE html><html class="h-full" lang="zh-CN"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_stack" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-tint-mint": "#DDF9E6", "accent-banner-to": "#E8FBE1", "error-container": "#ffdad6", "text-secondary": "#6A7268", "surface-container-lowest": "#ffffff", "border-subtle": "#EBF0E8", "primary-fixed-dim": "#82dd21", "surface-tint-green": "#EBFCD8", "surface-card": "#FFFFFF", "surface-container-low": "#f3f4ed", "primary-fixed": "#9dfb41", "outline-variant": "#c0cab0", "on-tertiary-fixed": "#0d2000", "background": "#f9faf3", "surface-tint": "#396a00", "on-secondary-fixed-variant": "#314e2c", "surface-dim": "#d9dbd4", "text-primary": "#111410", "on-primary": "#ffffff", "on-background": "#191c18", "rating-green": "#2F9E18", "inverse-primary": "#82dd21", "on-secondary-fixed": "#052105", "on-tertiary": "#ffffff", "on-primary-container": "#356300", "secondary-container": "#c7e9bb", "on-secondary": "#ffffff", "text-tertiary": "#9CA49A", "accent-banner-from": "#D5F97E", "on-surface": "#191c18", "surface-canvas": "#F7F9F6", "on-secondary-container": "#4c6a45", "primary-container": "#8ae62c", "surface-container-highest": "#e1e3dc", "surface-variant": "#e1e3dc", "primary": "#396a00", "tertiary-fixed-dim": "#81dd2a", "tertiary": "#376b00", "tertiary-fixed": "#9cfb48", "surface-bright": "#f9faf3", "inverse-on-surface": "#f0f1ea", "brand-accent-green": "#76D11B", "inverse-surface": "#2e312d", "surface-container-high": "#e7e9e2", "on-error-container": "#93000a", "secondary": "#486641", "surface-container": "#edefe8", "surface": "#f9faf3", "on-primary-fixed-variant": "#2a5000", "on-primary-fixed": "#0d2000", "on-tertiary-container": "#336300", "secondary-fixed-dim": "#aed0a3", "status-badge-text": "#1E3A1A", "on-tertiary-fixed-variant": "#285000", "outline": "#707a64", "status-badge-bg": "#E9F8D6", "tertiary-container": "#89e634", "error": "#ba1a1a", "secondary-fixed": "#c9ecbe", "on-error": "#ffffff", "on-surface-variant": "#404a36" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xl": "1.25rem", "space-md": "0.75rem", "margin": "1rem", "gutter-waterfall": "0.5rem", "space-xxs": "0.125rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin-detail": "1.25rem", "gutter": "0.75rem", "space-lg": "1rem", "space-2xl": "1.5rem" }, fontFamily: { "body-lg": ["Plus Jakarta Sans"], "label-badge": ["Inter"], "body-sm": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "tabbar-label": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-capsule": ["Inter"], "body-md": ["Plus Jakarta Sans"] }, fontSize: { "body-lg": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "label-badge": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-sm": ["15px", { "lineHeight": "22px", "fontWeight": "600" }], "display-hero": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "tabbar-label": ["10px", { "lineHeight": "14px", "fontWeight": "600" }], "headline-md": ["17px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-capsule": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "body-md": ["13px", { "lineHeight": "20px", "fontWeight": "400" }] } } } };</script><style>@layer base { html, body { width: 100vw; margin: 0; padding: 0; } body { overscroll-behavior: none; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-text-primary min-h-screen flex flex-col antialiased"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] pt-safe"><div class="h-14 px-margin flex items-center justify-between select-none"><div class="flex items-center min-w-[44px]"><button aria-label="返回" class="w-11 h-11 -ml-space-xs flex items-center justify-center rounded-full text-text-primary active:bg-surface-container-high transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span></button></div><div class="flex-1 px-space-xs text-center truncate"><h1 class="font-headline-md text-headline-md text-text-primary tracking-tight truncate">Terms &amp; Privacy</h1></div><div aria-hidden="true" class="w-[105px] h-11 flex-shrink-0 flex items-center justify-end pointer-events-none"></div></div></header><main class="flex-1 flex flex-col relative w-full pt-14 pb-safe bg-surface"><div class="flex flex-col w-full pb-28">
+<!-- 顶部双 Tab 切换 -->
+<div class="sticky top-0 z-40 bg-surface/95 backdrop-blur-md px-margin py-space-xs shadow-sm">
+<div class="flex items-center justify-around relative">
+<button class="flex-1 py-3 text-center transition-all relative flex flex-col items-center" id="tab-terms" onclick="switchLegalTab('terms')" type="button">
+<span class="font-headline-sm text-headline-sm text-text-primary font-bold" id="tab-terms-text">用户服务协议</span>
+<div class="h-1 w-12 bg-primary-container rounded-full mt-1.5 transition-all" id="tab-terms-indicator"></div>
+</button>
+<button class="flex-1 py-3 text-center transition-all relative flex flex-col items-center" id="tab-privacy" onclick="switchLegalTab('privacy')" type="button">
+<span class="font-headline-sm text-headline-sm text-text-tertiary" id="tab-privacy-text">隐私保护政策</span>
+<div class="h-1 w-12 bg-transparent rounded-full mt-1.5 transition-all" id="tab-privacy-indicator"></div>
+</button>
+</div>
+</div>
+<div class="px-margin pt-space-md">
+<!-- 版本与生效日期提示栏 -->
+<section class="bg-surface-tint-green rounded-xl p-space-md mb-space-lg shadow-sm">
+<div class="flex items-start gap-space-xs">
+<div class="w-6 h-6 rounded-full bg-status-badge-bg flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-status-badge-text" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-primary-container text-on-primary-fixed text-label-capsule font-label-capsule">版本号 V1.7.5</span>
+<span class="text-label-capsule font-label-capsule text-text-secondary">法律效力公示版</span>
+</div>
+<div class="mt-space-xs text-body-sm font-body-sm text-status-badge-text flex flex-col gap-0.5 leading-relaxed">
+<p>最近更新日期：2026年11月29日</p>
+<p>正式生效日期：2026年11月29日</p>
+</div>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs text-body-sm font-body-sm text-text-secondary leading-relaxed bg-surface-card/60 p-space-sm rounded-lg">
+        提示：请您在使用「匹小将」前仔细阅读并透彻理解本条款。点击“已阅读”或继续使用即视为您完全认可并自愿遵守。
+      </div>
+</section>
+<!-- 条款正文 1：用户服务协议 (默认显示) -->
+<article class="flex flex-col gap-space-xl" id="content-terms">
+<!-- 一、引言与平台定位 -->
+<section class="bg-surface-card p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-2 h-4 bg-primary-container rounded-full"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">一、引言与平台定位</h2>
+</div>
+<div class="text-body-md font-body-md text-text-primary flex flex-col gap-space-sm leading-[1.6]">
+<p>
+            欢迎使用「匹小将」（以下简称“本平台”或“我们”）。匹小将系聚焦于城市青年群体的匹克球潮流运动社区，致力于为广大球友提供专业场地索引、正手/反手/战术教学视频库、硬核装备评测体验以及同城球友互动交流服务。
+          </p>
+<p>
+            本平台包含微信原生小程序端与移动端 Web 双端应用，两端基于统一底层账户体系，实现用户等级、活动预约凭证与收藏夹实时双向互通。您在使用本平台各项功能时，均受本协议法律约束。
+          </p>
+</div>
+</section>
+<!-- 二、账号注册与多端登录 -->
+<section class="bg-surface-card p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-2 h-4 bg-primary-container rounded-full"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">二、账号注册与多端登录</h2>
+</div>
+<div class="text-body-md font-body-md text-text-primary flex flex-col gap-space-sm leading-[1.6]">
+<p>
+            1. <strong>快速授权与绑定：</strong>用户首次使用支持直接调用微信生态能力快捷登录；为保障账号财产安全与实名约场要求，您需完成手机号码短信安全验证绑定。
+          </p>
+<p>
+            2. <strong>云端多端同步：</strong>账号成功创建后，您的装备测评收藏、场地评价脚印、积分津贴等核心资产均通过分布式云服务即时同步，保障更换设备或跨端使用时体验无缝衔接。
+          </p>
+<p>
+            3. <strong>账户安全妥善保管：</strong>用户应自主保管验证码与终端使用权，严禁出租、倒卖或转借账户。因个人保管不当造成的预约失效或资产受损需自行承担责任。
+          </p>
+</div>
+</section>
+<!-- 三、内容发布与知识产权 -->
+<section class="bg-surface-card p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-2 h-4 bg-primary-container rounded-full"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">三、内容发布与知识产权</h2>
+</div>
+<div class="text-body-md font-body-md text-text-primary flex flex-col gap-space-sm leading-[1.6]">
+<p>
+            1. <strong>原创与版权权属：</strong>用户在社区板块发布的动态照片、教学视频切片、球馆探店打分等原创内容，其著作权完全归属于原创作者本人。
+          </p>
+<p>
+            2. <strong>平台展示授权：</strong>您公开发布即代表授予匹小将在全球范围内免版税、非独占的推广展示权利（包括但不限于精选流推荐、官号集锦展示及品牌球馆联名推介）。
+          </p>
+<p>
+            3. <strong>严谨审核准则：</strong>严禁发布含有虚假场地信息、无资质商业引流、侵犯第三方肖像权或违反公序良俗的有害言论。平台巡检系统将对违规内容执行秒级屏蔽下架与降权处罚。
+          </p>
+</div>
+</section>
+<!-- 四、装备交易与优惠返利规则 -->
+<section class="bg-surface-card p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-2 h-4 bg-primary-container rounded-full"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">四、装备交易与优惠返利规则</h2>
+</div>
+<div class="text-body-md font-body-md text-text-primary flex flex-col gap-space-sm leading-[1.6]">
+<div class="p-space-sm bg-surface-container rounded-lg mb-space-xs text-body-sm font-body-sm text-text-secondary">
+            核心要点：单层阳光分享 / 9折新人券实时抵扣 / 退款冲正防刷单
+          </div>
+<p>
+            1. <strong>单层分享裂变机制：</strong>平台推崇球友互助共享，严禁多层级传销式裂变推广。邀请新球友仅支持直系单层好友关系建立。
+          </p>
+<p>
+            2. <strong>9折折扣券发放：</strong>受邀新用户成功注册即获赠匹克球碳纤维球拍/专业球鞋适用的专属 9 折折扣券，单笔订单满额即可智能核销。
+          </p>
+<p>
+            3. <strong>订单履约与冲正作废：</strong>球拍等实物装备由品牌官方仓直发；如发生退货、拒签或恶意刷单退款行为，该笔交易对应累积的积分、返利金与分享奖励将全额自动执行冲正作废机制。
+          </p>
+</div>
+</section>
+<!-- 五、个人信息收集与权限保护 -->
+<section class="bg-surface-card p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-2 h-4 bg-primary-container rounded-full"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">五、个人信息收集与权限保护</h2>
+</div>
+<div class="text-body-md font-body-md text-text-primary flex flex-col gap-space-sm leading-[1.6]">
+<p class="font-bold text-text-primary">
+            【严正声明】本平台坚决捍卫用户数据安全底线，绝不强制索取手机通讯录、后台常驻录音或不相干设备敏感权限！
+          </p>
+<p>
+            1. <strong>相机与相册权限：</strong>仅在您主动上传头像、发布球馆探店附图或向客服反馈破损球拍照片时触发瞬时授权弹窗，拒绝授权不影响基础浏览。
+          </p>
+<p>
+            2. <strong>实物收件信息收集：</strong>仅在您发生装备选购、打卡兑礼等履约环节时，收集收货人姓名、手机号码及送达地址，该类信息经过行业标准端到端加密脱敏处理。
+          </p>
+</div>
+</section>
+<!-- 六、免责声明 -->
+<section class="bg-surface-card p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-2 h-4 bg-primary-container rounded-full"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">六、免责声明</h2>
+</div>
+<div class="text-body-md font-body-md text-text-primary flex flex-col gap-space-sm leading-[1.6]">
+<p>
+            1. <strong>场地实时状态：</strong>平台展示的场馆灯光配置、开放排期、淋浴与停车位收费标注均由驻场运营与球友热心提报，因天气变化或场地方临场调价引发的信息滞后，请以现场公示为准。
+          </p>
+<p>
+            2. <strong>运动人身安全：</strong>匹克球属于中高强度竞技运动，球友自发发起的同城约球活动属于民间互助性质。参与者请充分热身并自行配置运动意外险，平台不对非官方主办比赛的人身意外损伤承担连带民事赔偿责任。
+          </p>
+</div>
+</section>
+<!-- 七、联系我们与争议解决 -->
+<section class="bg-surface-card p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-2 h-4 bg-primary-container rounded-full"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">七、联系我们与争议解决</h2>
+</div>
+<div class="text-body-md font-body-md text-text-primary flex flex-col gap-space-sm leading-[1.6]">
+<p>
+            1. <strong>友好协商原则：</strong>若因本协议内容产生任何分歧或使用履约争议，双方应秉持积极友好的态度优先协商解决。
+          </p>
+<p>
+            2. <strong>官方通道对接：</strong>专属法律合规与服务监督事务，请直接致信官方合规运营团队：
+          </p>
+<div class="p-space-md bg-surface-container rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">mail</span>
+<span class="font-bold text-text-primary font-headline-sm text-headline-sm">legal@picklet.cn</span>
+</div>
+<button class="px-space-md py-1 bg-surface-card text-status-badge-text text-body-sm font-body-sm rounded-full active:scale-95 transition-transform shadow-sm" onclick="navigator.clipboard.writeText('legal@picklet.cn')" type="button">复制邮箱</button>
+</div>
+<p class="text-body-sm font-body-sm text-text-secondary mt-space-xs">
+            我们将在收到来信后的 3 个工作日内完成实名核验并正式函件答复。
+          </p>
+</div>
+</section>
+</article>
+<!-- 条款正文 2：隐私保护政策 (切换后显示) -->
+<article class="hidden flex-col gap-space-xl" id="content-privacy">
+<!-- 隐私政策概览 -->
+<section class="bg-surface-card p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-2 h-4 bg-primary-container rounded-full"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">一、我们如何收集和使用信息</h2>
+</div>
+<div class="text-body-md font-body-md text-text-primary flex flex-col gap-space-sm leading-[1.6]">
+<p>
+            匹小将（以下亦称“我们”）高度重视用户个人隐私。我们仅会在合法、合规、正当、必要的前提下收集以下必要业务数据：
+          </p>
+<p>
+            1. <strong>基础账户数据：</strong>微信开放平台授权的头像、昵称（脱敏展示）及绑定手机号，用于识别唯一运动档案。
+          </p>
+<p>
+            2. <strong>运动定位服务：</strong>在您检索“离我最近的匹克球场”时，经您弹窗明确授权后，获取粗略地理位置；若拒绝，您仍可手动切换城市和行政区检索。
+          </p>
+<p>
+            3. <strong>设备与日志数据：</strong>用于反作弊保障排位公正性及排查视频卡顿原因的设备型号、操作系统版本与崩溃日记，不包含用户通讯记录或个人隐私文件。
+          </p>
+</div>
+</section>
+<!-- 信息的存储与保护 -->
+<section class="bg-surface-card p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-2 h-4 bg-primary-container rounded-full"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">二、信息存储期限与安全防护</h2>
+</div>
+<div class="text-body-md font-body-md text-text-primary flex flex-col gap-space-sm leading-[1.6]">
+<p>
+            我们所有用户数据均存放于中华人民共和国境内合规云节点。采用金融级 AES-256 加密协议保障传输与静态落盘安全，且根据法律法规最短保存期限要求保留。注销账户后，我们将立即启动物理销毁或匿名化清理程序。
+          </p>
+</div>
+</section>
+<!-- 您的权利 -->
+<section class="bg-surface-card p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-2 h-4 bg-primary-container rounded-full"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">三、管理与注销权利</h2>
+</div>
+<div class="text-body-md font-body-md text-text-primary flex flex-col gap-space-sm leading-[1.6]">
+<p>
+            您拥有查阅、更正、导出与撤回授权个人信息的完全法定权利。如需注销账号或清空过往球友动态数据，可在「我的 - 账户安全设置 - 申请注销」中一键提交，系统将在 24 小时内完成核验解绑。
+          </p>
+</div>
+</section>
+</article>
+<!-- 底部印记徽标 -->
+<div class="mt-space-2xl mb-space-xl flex flex-col items-center justify-center text-center opacity-70">
+<div class="w-10 h-10 rounded-full bg-status-badge-bg flex items-center justify-center mb-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">sports_tennis</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-text-primary">匹小将 Pickleball</p>
+<p class="font-body-sm text-body-sm text-text-secondary mt-0.5">活力运动 · 诚信社区 · 阳光透明</p>
+</div>
+</div>
+<!-- 底部固定已阅确认条 -->
+<aside class="fixed bottom-0 inset-x-0 z-50 bg-surface/95 backdrop-blur-xl px-margin py-3 shadow-[0_-4px_20px_rgba(0,0,0,0.04)] flex items-center justify-between pb-[calc(0.75rem+env(safe-area-inset-bottom,0px))]">
+<div class="flex items-center gap-2 flex-1 mr-space-sm min-w-0">
+<span class="material-symbols-outlined text-rating-green text-[22px] flex-shrink-0" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-sm text-body-sm text-status-badge-text font-semibold truncate">我已阅读并完全知晓上述协议条款</span>
+</div>
+<button class="flex-shrink-0 px-space-xl h-11 bg-primary-container rounded-full flex items-center justify-center font-headline-sm text-headline-sm text-status-badge-text font-bold active:scale-95 transition-transform shadow-[0_4px_12px_rgba(138,230,44,0.35)]" onclick="confirmRead()" type="button">
+      确认
+    </button>
+</aside>
+</div>
+<script>
+  function switchLegalTab(target) {
+    const termsBtnText = document.getElementById('tab-terms-text');
+    const privacyBtnText = document.getElementById('tab-privacy-text');
+    const termsIndicator = document.getElementById('tab-terms-indicator');
+    const privacyIndicator = document.getElementById('tab-privacy-indicator');
+    const contentTerms = document.getElementById('content-terms');
+    const contentPrivacy = document.getElementById('content-privacy');
+
+    if (target === 'terms') {
+      termsBtnText.className = 'font-headline-sm text-headline-sm text-text-primary font-bold';
+      privacyBtnText.className = 'font-headline-sm text-headline-sm text-text-tertiary font-normal';
+      termsIndicator.className = 'h-1 w-12 bg-primary-container rounded-full mt-1.5 transition-all';
+      privacyIndicator.className = 'h-1 w-12 bg-transparent rounded-full mt-1.5 transition-all';
+      contentTerms.classList.remove('hidden');
+      contentTerms.classList.add('flex');
+      contentPrivacy.classList.add('hidden');
+      contentPrivacy.classList.remove('flex');
+    } else {
+      privacyBtnText.className = 'font-headline-sm text-headline-sm text-text-primary font-bold';
+      termsBtnText.className = 'font-headline-sm text-headline-sm text-text-tertiary font-normal';
+      privacyIndicator.className = 'h-1 w-12 bg-primary-container rounded-full mt-1.5 transition-all';
+      termsIndicator.className = 'h-1 w-12 bg-transparent rounded-full mt-1.5 transition-all';
+      contentPrivacy.classList.remove('hidden');
+      contentPrivacy.classList.add('flex');
+      contentTerms.classList.add('hidden');
+      contentTerms.classList.remove('flex');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function confirmRead() {
+    window.history.back();
+  }
+</script></main>
+
+</body></html>

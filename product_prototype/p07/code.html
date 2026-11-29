@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "brand-accent-green": "#76D11B", "on-secondary-container": "#4c6a45", "surface-container-highest": "#e1e3dc", "primary": "#396a00", "secondary-fixed": "#c9ecbe", "status-badge-text": "#1E3A1A", "surface-container": "#edefe8", "on-secondary-fixed": "#052105", "error-container": "#ffdad6", "text-primary": "#111410", "primary-container": "#8ae62c", "inverse-on-surface": "#f0f1ea", "on-tertiary": "#ffffff", "text-secondary": "#6A7268", "tertiary-fixed-dim": "#81dd2a", "rating-green": "#2F9E18", "surface-container-lowest": "#ffffff", "secondary-container": "#c7e9bb", "background": "#f9faf3", "surface-tint-green": "#EBFCD8", "on-tertiary-fixed-variant": "#285000", "status-badge-bg": "#E9F8D6", "outline-variant": "#c0cab0", "surface-card": "#FFFFFF", "surface-tint": "#396a00", "inverse-primary": "#82dd21", "secondary-fixed-dim": "#aed0a3", "surface-variant": "#e1e3dc", "tertiary": "#376b00", "surface-canvas": "#F7F9F6", "surface-container-high": "#e7e9e2", "secondary": "#486641", "on-primary-fixed": "#0d2000", "on-surface": "#191c18", "border-subtle": "#EBF0E8", "surface-tint-mint": "#DDF9E6", "surface-container-low": "#f3f4ed", "tertiary-fixed": "#9cfb48", "on-secondary-fixed-variant": "#314e2c", "on-primary-container": "#356300", "outline": "#707a64", "on-primary-fixed-variant": "#2a5000", "surface": "#f9faf3", "primary-fixed": "#9dfb41", "on-error": "#ffffff", "inverse-surface": "#2e312d", "on-tertiary-fixed": "#0d2000", "error": "#ba1a1a", "surface-bright": "#f9faf3", "on-primary": "#ffffff", "tertiary-container": "#89e634", "on-background": "#191c18", "on-error-container": "#93000a", "text-tertiary": "#9CA49A", "accent-banner-to": "#E8FBE1", "primary-fixed-dim": "#82dd21", "on-tertiary-container": "#336300", "surface-dim": "#d9dbd4", "on-secondary": "#ffffff", "on-surface-variant": "#404a36", "accent-banner-from": "#D5F97E" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xxs": "0.125rem", "space-xs": "0.25rem", "space-xl": "1.25rem", "space-2xl": "1.5rem", "gutter": "0.75rem", "space-md": "0.75rem", "space-sm": "0.5rem", "margin-detail": "1.25rem", "space-lg": "1rem", "margin": "1rem", "gutter-waterfall": "0.5rem" }, fontFamily: { "label-badge": ["Inter"], "display-hero": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "tabbar-label": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-capsule": ["Inter"] }, fontSize: { "label-badge": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "display-hero": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-lg": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["15px", { "lineHeight": "22px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "tabbar-label": ["10px", { "lineHeight": "14px", "fontWeight": "600" }], "headline-md": ["17px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-md": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-capsule": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 inset-x-0 z-50 bg-background/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] pt-safe"><div class="h-12 flex items-center justify-between pl-margin pr-[108px]"><button aria-label="返回" class="w-11 h-11 -ml-space-xs flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container active:scale-95 transition-all duration-150" onclick="history.back()"><span class="material-symbols-outlined text-[22px] leading-none select-none">arrow_back_ios_new</span></button><div class="flex-1 min-w-0 text-center px-space-xs"><h1 class="font-headline-md text-headline-md text-text-primary truncate tracking-tight">Venue Detail</h1></div><div aria-hidden="true" class="w-11 shrink-0 pointer-events-none"></div></div></header><main class="flex-1 flex flex-col relative w-full pt-12 pb-safe bg-background px-margin-detail"><div class="flex flex-col w-full pb-28">
+<!-- Hero Gallery Section -->
+<div class="relative w-full rounded-2xl overflow-hidden shadow-sm bg-surface-container-low">
+<div class="relative w-full aspect-[4/3] overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-500 ease-out" data-alt="Modern high-end indoor pickleball court with rainbow colored boundary lines, bright skylight roof, industrial exposed rafters, pastel neon signage, polished wood benches, and lush indoor monstera plants, shot with clean athletic lifestyle photography in high vibrancy" id="heroImage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUkJtFNaM3F-5eaXaU8uFeXxq7Z-Wpzj-rY6Wlvl6wFVSU-sEZJH6CFjjBJV7Zesf1r-kPehwWV-jzHgtyEidbhG2dmMtNLA09bn56eymQqR4UdIXYV7-p1VpEsn8m1BsDxA8JHX06fywC317ACorurDu3HObakBxyP1NrxLEwcvmEUd-3EKa2jiCom0YkccdcITfl1ydH4S8SvJbd8u6d0Q0zwYgfLkfwduGy09dx"/>
+<!-- Soft ambient gradient scrim -->
+<div class="absolute inset-0 bg-gradient-to-t from-text-primary/70 via-text-primary/10 to-transparent"></div>
+<!-- Top Badges -->
+<div class="absolute top-3 left-3 flex items-center space-x-1.5">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-text-primary/60 backdrop-blur-md text-surface font-label-capsule text-label-capsule">
+<span class="material-symbols-outlined text-[13px] mr-1 text-primary-container">camera_indoor</span>
+          室内 · 网红出片
+        </span>
+</div>
+<!-- Action Floating Heart -->
+<button aria-label="收藏场地" class="absolute top-3 right-3 w-10 h-10 rounded-full bg-surface/90 backdrop-blur-md flex items-center justify-center text-text-primary active:scale-90 transition-transform shadow-sm" id="heroHeartBtn" onclick="toggleHeroFavorite()">
+<span class="material-symbols-outlined text-[20px] transition-colors" id="heroHeartIcon">favorite_border</span>
+</button>
+<!-- Bottom Badges on Image -->
+<div class="absolute bottom-3 inset-x-3 flex items-center justify-between">
+<div class="flex items-center space-x-1.5 bg-text-primary/60 backdrop-blur-md px-2.5 py-1 rounded-full text-surface font-label-badge text-label-badge">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span>今日空闲 4 片场</span>
+</div>
+<div class="bg-text-primary/70 backdrop-blur-md px-2.5 py-1 rounded-full text-surface font-label-badge text-label-badge">
+<span id="carouselCounter">1</span> / 8
+        </div>
+</div>
+</div>
+<!-- Thumbnail Strip Preview -->
+<div class="px-3 py-2.5 bg-surface-card flex items-center space-x-2 overflow-x-auto no-scrollbar">
+<button class="shrink-0 w-12 h-12 rounded-xl overflow-hidden ring-2 ring-brand-accent-green" onclick="switchPhoto(1, this)">
+<img class="w-full h-full object-cover" data-alt="West Bund pickleball indoor court side view with neon glow and natural daylight pouring through translucent roof" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZWIEJ4yBcsmBuqK3zztYUmgQkGO7PDuLe_u9PDojsWk41tSDMBVIF_QC3Z-U6ofkgpInl-f-jaF6Qn38dxSFWa2irzh39VAUofmak-C1hsmoc-6oj6jgfA-OT7PRU-LHRKTjSW85bZV0_9X2qn7BFrZYutiUj-WpBRwuKJCSRs2yVDUZZe0Syzw0Ejqbkiyc0uIgRM1qcP2PnNtnpQeczYqEQokGdgBtH5Z5la60s"/>
+</button>
+<button class="shrink-0 w-12 h-12 rounded-xl overflow-hidden opacity-70 hover:opacity-100" onclick="switchPhoto(2, this)">
+<img class="w-full h-full object-cover" data-alt="Pickleball players serving ball under soft diffused architectural lighting with cyan and lime court paint" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6jvk0wrXOBmhRpqj5ieY7FfP3bWKxAIg1M1vI7E1CTkV87-YLxgBjlvQWknHG4p5fT-T8JAC74UhkyIRDLJwLuw_Lg-F5zNRqYrJijM8H2ODo5iIJkkHR5krWfAx2c7zK30DgiMf-VYKXuZo5xoMTH73ZqStHKC89dSGiRGcOhLNLMefnCYwWiY47JCrsPkW2g_dZJoaydg-dusp6z9VhNQJ05KjcCvbVLcZL5Oqg"/>
+</button>
+<button class="shrink-0 w-12 h-12 rounded-xl overflow-hidden opacity-70 hover:opacity-100" onclick="switchPhoto(3, this)">
+<img class="w-full h-full object-cover" data-alt="Match side athletic bench area with specialty iced matcha and aesthetic pickleball paddles resting on timber" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFyBaYK-eaGTFWe4OF36Oh2aGkVaXSQ5ocIgJt95cwV2Yty0vJgrc0mafN_9yJJGDAieVkNeYO4t_2kfrhFr23BJ9sl1HcXZYougDZEB562kG3nTIwueud_zv8wM7jMdUUdhzkq7vZjP4IVPq_gwKPqRcA8urMlCCVcKJr5Vg2XZLJBml2ZhizQZ9AfGvWE_Sn_AlINQaI3uGIKU9HukIUTnx1YGtzKcZ9EJ964skl"/>
+</button>
+<button class="shrink-0 w-12 h-12 rounded-xl overflow-hidden opacity-70 hover:opacity-100" onclick="switchPhoto(4, this)">
+<img class="w-full h-full object-cover" data-alt="Minimalist modern locker room and warm illuminated shower booths with organic sage green tiled aesthetics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdlal28ksoahQ9Az0x-tSY-9QuOjf21cbJrsLVvWFDTJFQiRBdu__vZpNT6nicr-Jonp1CtvpXjd1_2zAdKL0AStsXzwZA94eunqN4Zq-_SpqVmlqu2QaQJCI0iwMoWs8OB8ZNiAqNWBwdLegQFd6sf9F0g1oYtd_dxZH7CuFoKzMa_dkuEirrw6nWkH8w6BiSS2gQcLMc-z57OaaHCAxNo-_-myApldhKuAUqlDpp"/>
+</button>
+<button class="shrink-0 w-12 h-12 rounded-xl overflow-hidden opacity-70 hover:opacity-100 flex items-center justify-center bg-surface-container text-text-secondary font-label-capsule text-label-capsule" onclick="switchPhoto(5, this)">
+        +4
+      </button>
+</div>
+</div>
+<!-- Venue Title and Quick Metric Cluster -->
+<div class="mt-4 p-4 rounded-2xl bg-surface-card shadow-sm flex flex-col space-y-3">
+<div class="flex items-start justify-between gap-2">
+<div class="flex-1 min-w-0">
+<div class="flex items-center space-x-1.5 mb-1">
+<span class="px-2 py-0.5 rounded-full bg-status-badge-bg text-status-badge-text font-label-capsule text-label-capsule uppercase tracking-wide">
+            TOP 1 潮流球场
+          </span>
+<span class="text-text-tertiary font-body-sm text-body-sm">· 滨江艺文带</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight leading-tight">
+          西岸彩虹匹克球中心
+        </h2>
+<p class="font-body-sm text-body-sm text-text-secondary mt-0.5">
+          West Bund Rainbow Pickleball Club
+        </p>
+</div>
+<div class="shrink-0 flex flex-col items-end bg-surface-tint-green px-2.5 py-1.5 rounded-xl">
+<div class="flex items-center space-x-0.5 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">4.9</span>
+</div>
+<span class="font-body-sm text-[11px] text-text-secondary">128人打卡</span>
+</div>
+</div>
+<!-- Tags Row -->
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2.5 py-1 rounded-full bg-surface-tint-green text-status-badge-text font-label-badge text-label-badge">
+        # 网红出片
+      </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-text-secondary font-label-badge text-label-badge">
+        室内恒温空调
+      </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-text-secondary font-label-badge text-label-badge">
+        专业减震地胶
+      </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-text-secondary font-label-badge text-label-badge">
+        可租专业拍
+      </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-text-secondary font-label-badge text-label-badge">
+        免费停车2小时
+      </span>
+</div>
+</div>
+<!-- Essential Info Card (场地核心信息) -->
+<div class="mt-3 p-4 rounded-2xl bg-surface-card shadow-sm flex flex-col space-y-3.5">
+<div class="flex items-center justify-between pb-1">
+<span class="font-headline-sm text-headline-sm text-text-primary flex items-center">
+<span class="w-1.5 h-3.5 rounded-full bg-brand-accent-green mr-2"></span>
+        场地基本信息
+      </span>
+<span class="font-body-sm text-body-sm text-text-tertiary">更新于今日 09:30</span>
+</div>
+<!-- Pure text address adhering to PRD without map jumping -->
+<div class="flex items-start space-x-3 p-3 rounded-xl bg-surface-canvas">
+<div class="w-8 h-8 rounded-full bg-surface-card flex items-center justify-center shrink-0 shadow-sm text-primary">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="font-body-sm text-body-sm text-text-tertiary">场地地址</div>
+<div class="font-headline-sm text-headline-sm text-text-primary select-all break-words mt-0.5">
+          上海市徐汇区龙腾大道 2879 号 2号楼 101
+        </div>
+<div class="text-[11px] text-text-secondary mt-1 flex items-center">
+<span class="material-symbols-outlined text-[13px] mr-0.5">directions_subway</span>
+          距地铁11号线云锦路站 5 号口步行 420m
+        </div>
+</div>
+</div>
+<!-- Grid Specifications -->
+<div class="grid grid-cols-1 gap-2.5 pt-0.5">
+<!-- Time -->
+<div class="flex items-center space-x-3 px-1">
+<span class="material-symbols-outlined text-text-secondary text-[20px] shrink-0">schedule</span>
+<div class="flex-1 flex items-baseline justify-between">
+<span class="font-body-md text-body-md text-text-secondary">开放时间</span>
+<span class="font-headline-sm text-headline-sm text-text-primary">周一至周日 08:00 - 22:30</span>
+</div>
+</div>
+<!-- Courts Capacity -->
+<div class="flex items-center space-x-3 px-1">
+<span class="material-symbols-outlined text-text-secondary text-[20px] shrink-0">sports_tennis</span>
+<div class="flex-1 flex items-baseline justify-between">
+<span class="font-body-md text-body-md text-text-secondary">场地规模</span>
+<span class="font-headline-sm text-headline-sm text-text-primary">
+            室内 6 片标准场 <span class="text-rating-green font-bold font-label-badge text-label-badge ml-1">(空闲 4 片)</span>
+</span>
+</div>
+</div>
+<!-- Facilities Amenities -->
+<div class="flex items-start space-x-3 px-1">
+<span class="material-symbols-outlined text-text-secondary text-[20px] shrink-0 mt-0.5">checkroom</span>
+<div class="flex-1 flex flex-col">
+<div class="flex items-baseline justify-between">
+<span class="font-body-md text-body-md text-text-secondary">场地配套</span>
+<span class="font-body-md text-body-md text-text-primary text-right font-medium">完整设施配置</span>
+</div>
+<div class="font-body-sm text-body-sm text-text-secondary mt-0.5">
+            更衣淋浴间 · 运动咖啡吧 · 器材租借 · 极佳采光天窗
+          </div>
+</div>
+</div>
+</div>
+<!-- Official PRD Compliance Notice Card -->
+<div class="mt-1 p-3 rounded-xl bg-status-badge-bg/70 flex items-start space-x-2.5">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">info</span>
+<div class="font-body-sm text-body-sm text-status-badge-text leading-relaxed">
+<span class="font-bold">现场提示：</span>场地信息由运营维护，实际情况以现场为准。现场提供球拍租赁（20元/拍），建议提前联系前台确认场地。
+      </div>
+</div>
+</div>
+<!-- Feature Highlights (场地特色与出片机位) -->
+<div class="mt-3 p-4 rounded-2xl bg-surface-card shadow-sm flex flex-col space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-text-primary flex items-center">
+<span class="w-1.5 h-3.5 rounded-full bg-brand-accent-green mr-2"></span>
+        场地特色与出片机位
+      </span>
+<span class="px-2 py-0.5 rounded-full bg-surface-tint-mint text-status-badge-text font-label-capsule text-label-capsule">
+        摄影师推荐
+      </span>
+</div>
+<div class="space-y-3 font-body-md text-body-md text-text-secondary leading-relaxed">
+<p class="p-3 rounded-xl bg-surface-canvas text-text-primary font-normal">
+<strong class="font-bold text-text-primary">✨ 滨江艺术光影与彩虹地标：</strong>
+        球场坐落于西岸滨江核心艺术走廊，拥有高挑空的半透明漫射天幕，即使正午也无需直面刺眼阳光。地面特别铺设高饱和度的彩虹拼接防眩缓震层，穿亮色球服在 3 号场侧方位抓拍反手截击，色彩张力拉满。
+      </p>
+<p class="p-3 rounded-xl bg-surface-canvas text-text-primary font-normal">
+<strong class="font-bold text-text-primary">☕ 社交冷萃吧与露台休息区：</strong>
+        内设轻食能量补给站与精品冷萃咖啡吧，观赛阶梯配备全系原木长凳与热带绿植景观。打完球在这里放松畅聊，出片自带松弛有度的都市运动度假感。
+      </p>
+</div>
+</div>
+<!-- Nine-Grid Photo Gallery ('球友实拍图集') -->
+<div class="mt-3 p-4 rounded-2xl bg-surface-card shadow-sm flex flex-col space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="font-headline-sm text-headline-sm text-text-primary flex items-center">
+<span class="w-1.5 h-3.5 rounded-full bg-brand-accent-green mr-2"></span>
+          球友实拍图集
+        </span>
+<span class="font-body-sm text-body-sm text-text-tertiary">(9)</span>
+</div>
+<button class="font-label-badge text-label-badge text-primary flex items-center">
+        查看原图
+        <span class="material-symbols-outlined text-[16px] ml-0.5">chevron_right</span>
+</button>
+</div>
+<!-- 3x3 photo grid -->
+<div class="grid grid-cols-3 gap-2">
+<!-- Item 1 -->
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-low active:scale-95 transition-transform cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Female tennis and pickleball player in pastel pink athletic skirt smiling on rainbow indoor court holding neon paddle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHahyl-Et6VeReollbatnZ-ViYHWyQSSVS23QueDD3wyjP1yW2ktVZKsjtVjRvNNC2gJPTQKEIZqZIAZzcdG_eva-xAExEZYlkiy11CDkFBX6nM050temAYEAD5gT_vvxRPmfbaJeaqfqNtNXEZxYGKcRrM2UFF88Pb1Gu7sdnWFNwU8ImDUas8se7I2NwPo81ft9-UDQoht63yoBZTeEeW_CUTPyFo4ToCeUWfmr1"/>
+</div>
+<!-- Item 2 -->
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-low active:scale-95 transition-transform cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="High angle shot of four young people playing doubles match on vibrant colorful pickleball indoor court" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBFbKI2WE2KuTP3zjPraAe_FgIG9KIFkb0_SIHpgXuMWADFJZ9IGbqC0yWIHt5Pqq6kbAQlTicGKx4CnC5nJlVFilIa9cYMnZ573YoyUCjpmWmhVx6kEHPT0U0ABHG4_HfppMGRJaXsnaeRtMJrX08rVhe7ufgG4aDfDkD3pvhvMS_Yxkc7568mCQdLdI0ph2LlIupAAIFrRAP4r3u2lMjBSCBDdNHa_y-SgXpqmXY"/>
+</div>
+<!-- Item 3 -->
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-low active:scale-95 transition-transform cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Close up aesthetic shot of green pickleball ball hitting sweetspot of carbon fiber paddle near net" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1-Za7zFG08yj7iZV3mCEnjt7t46ZlJS-pM-Pirh7vKVz5YAaEYjh-ahAcQyYSHB_tUVRyyUW9GE84zLF5syq-Xt241YG82fDdM4gr4hVWc9ScoaSdDESHgoyW6y9Jd8eXfpbsrze9Dbok66WAwjt4XRRcw2R6rPa6RkT9NktgLnBAyxpUmw49bkAJlGzsYOvEQJFOmc0BHWud5M-hhoeeyYjRlpuXp4ezWuz_X9wt"/>
+</div>
+<!-- Item 4 -->
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-low active:scale-95 transition-transform cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Aesthetic coffee bar corner inside pickleball club with neon lights and wooden spectator bleachers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy8iZEpLNLxp5KKXM94BqmJGVLb75FOchoVOsTx_uE6JW18TTOxe3Pp2V9-BwR1aSZDvZ4-t11LCdFldGQ-uiW2BgXOP1FXXt8DbpSKrFXRNysuP3O_b9NHz4iRoVVvR2HaxnY3-XHdNAk4hkEjnis8AawWXWpzpKSwFwKUhBJoOt7_Y4QH649QAE7UTHRhDI4URsUjoEWzxTrLI4Ruk8imF7GFNZOF1NegRuGzT_A"/>
+</div>
+<!-- Item 5 -->
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-low active:scale-95 transition-transform cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Modern locker room mirror selfie area with clean lighting and sports equipment display" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDInYeM2Ra7sBFpAWs9VA85Fi06EHEMRdct9bEnDrbg0yTSKJRbXyDlOg5fORgexcL1LhrPVaal4-MRhQPaQLYPaoC09fD7b_xrsRwVOUxndhcD-buvyB2cVu3H_AdT_rAvJzBeM05RvuoSoH6mlpkVAqOVGTU2R4gmbgAx9w6OAeBC_B_GXeP5zUE7tR4DyL2ZJ-SlF3QOMs8vYGuQBgqepLlbO2215gZr6GsZxXOx"/>
+</div>
+<!-- Item 6 -->
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-low active:scale-95 transition-transform cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Sunlight beam cutting through warehouse ceiling lighting up indoor pickleball net with dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJsQoIUb4cefw76tvxKDkCPwsa9xDAuUZV360bZvqBIYbTPmCtQBC5Tkvf4-8AM52zPKJtniVSpTx63I9tMtm86w794AQSmRjEMYpfBH-a44iZacM5rGEndoRG__ftol7ucyclbN3PaIq3eGuLShYcoLoQKIJIPOaAaUgDN2mBWgaDB9eCQF3VI_M1PT7_YvEma38HOZtwRelCXEg8xahh63l84Y35PBTRSqU63eTN"/>
+</div>
+<!-- Item 7 -->
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-low active:scale-95 transition-transform cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Rental pickleball gear display with modern carbon fiber and honeycomb paddles neatly hung" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByuU_uhN2Fhqld0QWlLCcL0ttecFz2ljc08TW81jHSzxzG3mwpaviXfq-vdeSqWgIRm48CoeYvNE1Sdgej7gqF-v3DbnrRaRfI8UxvfPgJ-PlAqbEgPdaIEx7CaBwqA-r5EKy_GB37R9c6lx8lvNle2yPgYRDDrGFyTLcCIiayio3nuOeqxDAEY4S5V_FRecgnCOZVBE-zUwkH8UyJDHaw6B0NbgyIU4zBfvVQKzK3"/>
+</div>
+<!-- Item 8 -->
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-low active:scale-95 transition-transform cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Trendy group photo of friends high fiving after an energetic pickleball match in Shanghai" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfGFlpDiohlkkhAZWrju5yMVzg-S8tUPWEiDPpjEQhL2egUvvCTh71P-D9jOtUOmDWSDXmOoXk7ounTec3csx71s6eSPCkQy0AhnN2vYhv5VC1d9ZKHMK8q57fARA9TciGhkvy9XJdJekdioDE5htINl-3nY5L7b4sdwInBH9V9aYXKg2z5sSpHrQPxAFctYZ8RI9FAGKGGVIwCCKucxqhosVTv2Hyutg_T2H7ZfEs"/>
+</div>
+<!-- Item 9 with overlay -->
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-low active:scale-95 transition-transform cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Night game pickleball court with energetic cyberpunk cyan and lime LED strip lights reflecting on floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC07pEViFuy9yeqYBxIPNv2R4tO-SKjn73KckYCngAks573pi9EwoHDuTryrDGlcJ43wrvsqIj8Lu0wHYyCK4eCs_Qd-LpeuL-AvYSSfYsRs4qhHpnbWywWFQceOmp15k0DAiGfNS8m-flpJnM3SqQHzx2VFkkZvw4G2ep9b6puZ7OQGCSZwplBq03VdC7Xnow70MQ7l45BYcLRHACX69z9vuEwfu84UeYP1EQqTa22"/>
+<div class="absolute inset-0 bg-text-primary/50 flex flex-col items-center justify-center text-surface">
+<span class="material-symbols-outlined text-[20px]">photo_library</span>
+<span class="font-label-capsule text-label-capsule mt-0.5">+24 实拍</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Frequently Asked Mini QA Card -->
+<div class="mt-3 p-4 rounded-2xl bg-surface-card shadow-sm flex flex-col space-y-2.5">
+<span class="font-headline-sm text-headline-sm text-text-primary flex items-center">
+<span class="w-1.5 h-3.5 rounded-full bg-brand-accent-green mr-2"></span>
+      新手打卡须知
+    </span>
+<div class="space-y-2">
+<div class="flex items-start space-x-2">
+<span class="font-headline-sm text-headline-sm text-primary">Q:</span>
+<div class="text-body-sm font-body-sm text-text-secondary">
+<span class="font-bold text-text-primary">需要自带球拍和球吗？</span>
+          前台提供入门级和进阶款碳纤维球拍租赁（20元/拍/次），用球现场免费提供畅打。
+        </div>
+</div>
+<div class="flex items-start space-x-2">
+<span class="font-headline-sm text-headline-sm text-primary">Q:</span>
+<div class="text-body-sm font-body-sm text-text-secondary">
+<span class="font-bold text-text-primary">球场地面穿什么鞋合适？</span>
+          必须穿着无痕胶底运动鞋或网球/室内综合训练鞋入场，禁止黑胶底及硬底鞋。
+        </div>
+</div>
+</div>
+</div>
+<!-- Bottom Floating Sticky Action Dock (Strict 44px+ touch ergonomics) -->
+<div class="fixed bottom-0 inset-x-0 z-40 bg-surface-card/95 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.06)] pb-safe">
+<div class="max-w-[480px] mx-auto px-4 py-2.5 flex items-center justify-between space-x-3">
+<!-- Action 1: Favorite Toggle -->
+<button aria-label="收藏场地" class="w-12 h-12 rounded-2xl bg-surface-canvas active:scale-95 flex flex-col items-center justify-center text-text-secondary hover:text-text-primary transition-all shrink-0" id="dockHeartBtn" onclick="toggleHeroFavorite()">
+<span class="material-symbols-outlined text-[22px]" id="dockHeartIcon">favorite_border</span>
+<span class="font-tabbar-label text-tabbar-label scale-90" id="dockHeartText">收藏</span>
+</button>
+<!-- Action 2: Venue Consultation -->
+<button aria-label="球场咨询" class="w-12 h-12 rounded-2xl bg-surface-canvas active:scale-95 flex flex-col items-center justify-center text-text-secondary hover:text-text-primary transition-all shrink-0" onclick="openConsultModal()">
+<span class="material-symbols-outlined text-[22px]">chat</span>
+<span class="font-tabbar-label text-tabbar-label scale-90">咨询</span>
+</button>
+<!-- Action 3: Primary CTA Button -->
+<button class="flex-1 h-12 rounded-full bg-primary-container text-status-badge-text font-headline-md text-headline-md flex items-center justify-center space-x-2 shadow-[0_4px_16px_rgba(138,230,44,0.35)] active:scale-[0.98] transition-all" onclick="handleBookingAction()">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span>查看场次与预订</span>
+</button>
+</div>
+</div>
+<!-- Toast Notification element -->
+<div class="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-text-primary/90 text-surface text-body-sm font-body-sm shadow-xl flex items-center space-x-2 pointer-events-none opacity-0 transition-opacity duration-300" id="toastNotification">
+<span class="material-symbols-outlined text-[16px] text-brand-accent-green">check_circle</span>
+<span id="toastMessage">已加入我的收藏</span>
+</div>
+</div>
+<script>
+  let isFavorited = false;
+
+  function toggleHeroFavorite() {
+    isFavorited = !isFavorited;
+    const heroIcon = document.getElementById('heroHeartIcon');
+    const dockIcon = document.getElementById('dockHeartIcon');
+    const dockText = document.getElementById('dockHeartText');
+
+    if (isFavorited) {
+      heroIcon.innerText = 'favorite';
+      heroIcon.classList.add('text-error');
+      heroIcon.style.fontVariationSettings = "'FILL' 1";
+
+      dockIcon.innerText = 'favorite';
+      dockIcon.classList.add('text-error');
+      dockIcon.style.fontVariationSettings = "'FILL' 1";
+      dockText.innerText = '已收藏';
+      showToast('已收藏至「我的 - 场地」');
+    } else {
+      heroIcon.innerText = 'favorite_border';
+      heroIcon.classList.remove('text-error');
+      heroIcon.style.fontVariationSettings = "'FILL' 0";
+
+      dockIcon.innerText = 'favorite_border';
+      dockIcon.classList.remove('text-error');
+      dockIcon.style.fontVariationSettings = "'FILL' 0";
+      dockText.innerText = '收藏';
+      showToast('已取消收藏');
+    }
+  }
+
+  function switchPhoto(index, el) {
+    const counter = document.getElementById('carouselCounter');
+    if (counter) counter.innerText = index;
+
+    // Remove active ring on all sibling buttons
+    const siblings = el.parentElement.querySelectorAll('button');
+    siblings.forEach(btn => {
+      btn.classList.remove('ring-2', 'ring-brand-accent-green');
+      btn.classList.add('opacity-70');
+    });
+
+    el.classList.add('ring-2', 'ring-brand-accent-green');
+    el.classList.remove('opacity-70');
+  }
+
+  function openConsultModal() {
+    showToast('前台咨询热线：021-6482XXXX (09:00-22:00)');
+  }
+
+  function handleBookingAction() {
+    showToast('正在获取实时场地与散客拼球档期...');
+  }
+
+  function showToast(msg) {
+    const toast = document.getElementById('toastNotification');
+    const toastMsg = document.getElementById('toastMessage');
+    if (!toast || !toastMsg) return;
+
+    toastMsg.innerText = msg;
+    toast.classList.remove('opacity-0');
+    toast.classList.add('opacity-100');
+
+    setTimeout(() => {
+      toast.classList.remove('opacity-100');
+      toast.classList.add('opacity-0');
+    }, 2200);
+  }
+</script></main></body></html>

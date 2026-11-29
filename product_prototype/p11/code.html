@@ -1,0 +1,284 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_stack" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#f9faf3;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "error-container": "#ffdad6", "outline": "#707a64", "on-primary-container": "#356300", "on-error-container": "#93000a", "outline-variant": "#c0cab0", "tertiary-fixed-dim": "#81dd2a", "on-secondary-fixed": "#052105", "primary": "#396a00", "surface-variant": "#e1e3dc", "accent-banner-to": "#E8FBE1", "tertiary-fixed": "#9cfb48", "status-badge-text": "#1E3A1A", "on-surface-variant": "#404a36", "text-secondary": "#6A7268", "surface-tint-mint": "#DDF9E6", "error": "#ba1a1a", "background": "#f9faf3", "on-primary-fixed-variant": "#2a5000", "secondary-fixed": "#c9ecbe", "secondary-fixed-dim": "#aed0a3", "accent-banner-from": "#D5F97E", "primary-container": "#8ae62c", "on-secondary-container": "#4c6a45", "surface-dim": "#d9dbd4", "inverse-on-surface": "#f0f1ea", "rating-green": "#2F9E18", "primary-fixed-dim": "#82dd21", "brand-accent-green": "#76D11B", "on-background": "#191c18", "surface-canvas": "#F7F9F6", "surface-bright": "#f9faf3", "surface": "#f9faf3", "surface-tint-green": "#EBFCD8", "surface-container-lowest": "#ffffff", "text-tertiary": "#9CA49A", "surface-container": "#edefe8", "on-tertiary-fixed-variant": "#285000", "tertiary-container": "#89e634", "secondary-container": "#c7e9bb", "surface-card": "#FFFFFF", "border-subtle": "#EBF0E8", "inverse-surface": "#2e312d", "surface-tint": "#396a00", "surface-container-highest": "#e1e3dc", "surface-container-high": "#e7e9e2", "primary-fixed": "#9dfb41", "on-error": "#ffffff", "on-surface": "#191c18", "on-tertiary-container": "#336300", "text-primary": "#111410", "on-tertiary-fixed": "#0d2000", "tertiary": "#376b00", "inverse-primary": "#82dd21", "status-badge-bg": "#E9F8D6", "on-primary": "#ffffff", "secondary": "#486641", "surface-container-low": "#f3f4ed", "on-secondary": "#ffffff", "on-tertiary": "#ffffff", "on-primary-fixed": "#0d2000", "on-secondary-fixed-variant": "#314e2c" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "margin": "1rem", "space-lg": "1rem", "gutter-waterfall": "0.5rem", "space-xs": "0.25rem", "space-xl": "1.25rem", "space-md": "0.75rem", "margin-detail": "1.25rem", "space-xxs": "0.125rem", "space-sm": "0.5rem", "gutter": "0.75rem", "space-2xl": "1.5rem" }, "fontFamily": { "body-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "label-capsule": ["Inter"], "body-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-badge": ["Inter"], "tabbar-label": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"] }, "fontSize": { "body-lg": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-md": ["17px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-capsule": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "body-md": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-badge": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "tabbar-label": ["10px", { "lineHeight": "14px", "fontWeight": "600" }], "headline-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "display-hero": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-sm": ["15px", { "lineHeight": "22px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-text-primary min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-14 px-space-xs flex items-center justify-between pr-[105px]"><div class="flex items-center min-w-0 gap-space-xs"><button aria-label="返回" class="w-11 h-11 flex items-center justify-center text-text-primary rounded-full hover:bg-surface-variant/40 active:scale-95 transition-all" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span></button><h1 class="font-headline-md text-headline-md text-text-primary tracking-tight truncate">My Favorites</h1></div></div></header><main class="flex-1 flex flex-col relative w-full pt-14 bg-surface pb-safe"><div class="flex flex-col w-full pb-10">
+<!-- M2 横向滑动类型 Tab 栏 (带数量角标 & 顺畅横划) -->
+<section class="sticky top-0 z-30 bg-surface/95 backdrop-blur-md pt-space-xs pb-space-sm px-margin">
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-space-xxs" id="tab-container">
+<button class="tab-btn shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary-container shadow-sm transition-all duration-200" onclick="switchTab('all', this)">
+<span class="font-headline-sm text-headline-sm">全部</span>
+<span class="font-label-capsule text-label-capsule px-1.5 py-0.5 rounded-full bg-status-badge-bg text-status-badge-text">28</span>
+</button>
+<button class="tab-btn shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-low text-text-secondary transition-all duration-200 hover:bg-surface-container" onclick="switchTab('news', this)">
+<span class="font-headline-sm text-headline-sm">资讯</span>
+<span class="font-label-capsule text-label-capsule px-1.5 py-0.5 rounded-full bg-surface-variant text-text-secondary">8</span>
+</button>
+<button class="tab-btn shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-low text-text-secondary transition-all duration-200 hover:bg-surface-container" onclick="switchTab('tutorials', this)">
+<span class="font-headline-sm text-headline-sm">教学</span>
+<span class="font-label-capsule text-label-capsule px-1.5 py-0.5 rounded-full bg-surface-variant text-text-secondary">6</span>
+</button>
+<button class="tab-btn shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-low text-text-secondary transition-all duration-200 hover:bg-surface-container" onclick="switchTab('venues', this)">
+<span class="font-headline-sm text-headline-sm">场地</span>
+<span class="font-label-capsule text-label-capsule px-1.5 py-0.5 rounded-full bg-surface-variant text-text-secondary">9</span>
+</button>
+<button class="tab-btn shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-low text-text-secondary transition-all duration-200 hover:bg-surface-container" onclick="switchTab('gear', this)">
+<span class="font-headline-sm text-headline-sm">装备</span>
+<span class="font-label-capsule text-label-capsule px-1.5 py-0.5 rounded-full bg-surface-variant text-text-secondary">5</span>
+</button>
+</div>
+</section>
+<!-- M3 收藏卡片列表流 -->
+<div class="flex flex-col gap-space-md px-margin mt-space-xs" id="fav-list">
+<!-- 1. 教学卡片 -->
+<article class="fav-card bg-surface-container-lowest rounded-DEFAULT p-space-sm shadow-[0_6px_20px_-4px_rgba(22,45,18,0.04)] flex flex-col gap-space-sm relative transition-all duration-300" data-category="tutorials">
+<div class="flex gap-space-md items-center">
+<div class="relative w-28 h-24 rounded-[14px] overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A focused dynamic pickleball player demonstrating a forehand volley technique on an outdoor green court, golden hour daylight, crisp athletic motion, crisp cinematic shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrS0XyRQnP8zSYwYtpB_J4VHOgKEBSwj2UjTs_rn5QuYRvWKf0wMcssWt1bvk8cZQC5pXygBS6RDWiW6EEQVDAO39oa0TRBM3smAnMi5DLdKTEeLGg0g1IAQjCUQitpk_Vgpa5dRtfPPoaprjvxfM_2c2fIoVErh9JW-T_zcPhu4p8TpdpYuo5qizuqisZNOSvwlLI7r2w1BBgKvpIs-mdmuYfCkExdM6SYqfyV7_q">
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 bg-black/60 backdrop-blur-sm text-white font-label-capsule text-label-capsule rounded-full">⭐入门教学</span>
+<span class="absolute bottom-1.5 right-1.5 px-1.5 py-0.2 bg-black/50 text-white font-label-capsule text-label-capsule rounded-full">03:12</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0 justify-between h-24 py-0.5">
+<div class="flex items-start justify-between gap-1">
+<h2 class="font-headline-sm text-headline-sm text-text-primary line-clamp-2 leading-tight">零基础入门：3分钟掌握正手截击</h2>
+<button aria-label="取消收藏" class="fav-btn shrink-0 w-11 h-11 -mr-2 -mt-2 flex items-center justify-center text-primary active:scale-90 transition-transform" onclick="toggleFav(this, '零基础入门教学')">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm text-text-secondary">
+<div class="flex items-center gap-1.5">
+<span class="w-4 h-4 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[12px]">sports_tennis</span>
+</span>
+<span>教练 Mike</span>
+</div>
+<span class="text-text-tertiary">收藏于 昨天</span>
+</div>
+</div>
+</div>
+</article>
+<!-- 2. 场地卡片 -->
+<article class="fav-card bg-surface-container-lowest rounded-DEFAULT p-space-sm shadow-[0_6px_20px_-4px_rgba(22,45,18,0.04)] flex flex-col gap-space-sm relative transition-all duration-300" data-category="venues">
+<div class="flex gap-space-md items-center">
+<div class="relative w-28 h-24 rounded-[14px] overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Vibrant modern indoor pickleball center with rainbow colorful courts, neon accent lights, energetic contemporary sports architecture, pristine and airy ambiance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4RDHmddOGsONSx784Y8MioZ1kPq-NUxkeq8crT98EE84DugmjUeDtHzJptU57BFC3wmDh81iE1aZF1sQvNpYk2xftSpZwgikBFALmMAn1lLf8jnvV_baK1uaF_1gpr3VFXmcoem19vHnppgZLIXpDm9pZw-P4Pq0brLV5KjO1tknMYPTQH4ysH5tu-1hbQzhR6TRL_8S9J2D46TFCmRhv8VbKRCbnk2q7-OgHabbH">
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 bg-status-badge-bg/90 backdrop-blur-sm text-status-badge-text font-label-capsule text-label-capsule rounded-full">室内·网红出片</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0 justify-between h-24 py-0.5">
+<div class="flex items-start justify-between gap-1">
+<h2 class="font-headline-sm text-headline-sm text-text-primary line-clamp-1 leading-tight">西岸彩虹匹克球中心</h2>
+<button aria-label="取消收藏" class="fav-btn shrink-0 w-11 h-11 -mr-2 -mt-2 flex items-center justify-center text-primary active:scale-90 transition-transform" onclick="toggleFav(this, '西岸彩虹匹克球中心')">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-text-secondary truncate">
+<span class="flex items-center text-rating-green font-bold gap-0.5">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>4.9
+            </span>
+<span class="text-outline-variant">•</span>
+<span class="truncate">徐汇区龙腾大道</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm text-text-tertiary">
+<span class="px-2 py-0.5 rounded-full bg-surface-tint-mint text-status-badge-text font-label-capsule text-label-capsule">营业中 08:00-22:00</span>
+<span>收藏于 3天前</span>
+</div>
+</div>
+</div>
+</article>
+<!-- 3. 装备卡片 -->
+<article class="fav-card bg-surface-container-lowest rounded-DEFAULT p-space-sm shadow-[0_6px_20px_-4px_rgba(22,45,18,0.04)] flex flex-col gap-space-sm relative transition-all duration-300" data-category="gear">
+<div class="flex gap-space-md items-center">
+<div class="relative w-28 h-24 rounded-[14px] overflow-hidden shrink-0 bg-surface-canvas flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="High performance pickleball paddle with carbon fiber sleek weave pattern and electric lime-green edge trim, pure studio product shot with subtle shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuRlj8DYQWtB6ptwrZQ8Xfbcckrpm0VREUW4MX9vgw2jsuDHK4QUtrFJ_BFA2KG7K_SH3-U-VMqXOMzrCEcbhwm0qzg0IaHpalmDx4cbYFKWdV78es3s-SEG2sPtCbS-8ieEfl0zn6_-A44dGRRnhBqWEmOaJ_rHjyF8YVU57X369-JDCvUpX7jc2rxCM_m2ksbtvAnCv4_0ypgG6MKqBBdgYpt3GOGafutEbkraSd">
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 bg-brand-accent-green/20 text-on-primary-fixed-variant font-label-capsule text-label-capsule rounded-full">在售·9折优惠</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0 justify-between h-24 py-0.5">
+<div class="flex items-start justify-between gap-1">
+<h2 class="font-headline-sm text-headline-sm text-text-primary line-clamp-2 leading-tight">PicklePro 碳纤维轻量进阶球拍 Aero Pro</h2>
+<button aria-label="取消收藏" class="fav-btn shrink-0 w-11 h-11 -mr-2 -mt-2 flex items-center justify-center text-primary active:scale-90 transition-transform" onclick="toggleFav(this, 'Aero Pro 碳纤维球拍')">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="flex items-baseline justify-between">
+<div class="flex items-baseline gap-1 text-primary">
+<span class="font-headline-md text-headline-md font-bold">¥499</span>
+<span class="font-label-capsule text-label-capsule text-text-secondary">起</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-tertiary">收藏于 4月10日</span>
+</div>
+</div>
+</div>
+</article>
+<!-- 4. 资讯卡片 -->
+<article class="fav-card bg-surface-container-lowest rounded-DEFAULT p-space-sm shadow-[0_6px_20px_-4px_rgba(22,45,18,0.04)] flex flex-col gap-space-sm relative transition-all duration-300" data-category="news">
+<div class="flex gap-space-md items-center">
+<div class="relative w-28 h-24 rounded-[14px] overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Exciting international pickleball championship tournament stage, energetic players competing, banners, spectator stands in background, bright sports arena lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfrW3jAX3W32rcWHLUaUbyDXHJnWv9bpqOycmkTTlUJyf2p5Gnp5tOOFsN0Z5sFu5fF0sUCIgPsExH2joRYeVMuGXjjz7Uj7yJHU-S_2vK553u1NUgltNlvr_gge1vS2TECE-sihI2fxdJQtIpUb8uEs7UrOiqQHw182vJozO0RqfCGIuEGYlvKegGDaha7W5iTSCNhJ4x3CbgzkEhv6mlSNxAVwiUMfiQUXUEklPF">
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 bg-primary text-on-primary font-label-capsule text-label-capsule rounded-full">赛事快讯</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0 justify-between h-24 py-0.5">
+<div class="flex items-start justify-between gap-1">
+<h2 class="font-headline-sm text-headline-sm text-text-primary line-clamp-2 leading-tight">2025 WPC 匹克球世界锦标赛中国分站赛官宣</h2>
+<button aria-label="取消收藏" class="fav-btn shrink-0 w-11 h-11 -mr-2 -mt-2 flex items-center justify-center text-primary active:scale-90 transition-transform" onclick="toggleFav(this, '2025 WPC 赛事快讯')">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm text-text-secondary">
+<span class="flex items-center gap-1 text-text-tertiary">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+              官方组委会
+            </span>
+<span class="text-text-tertiary">收藏于 4月8日</span>
+</div>
+</div>
+</div>
+</article>
+<!-- 5. 已下架失效示例卡片 -->
+<article class="fav-card bg-surface-container-low/70 rounded-DEFAULT p-space-sm shadow-none flex flex-col gap-space-sm relative opacity-70 transition-all duration-300" data-category="news" id="expired-card">
+<div class="flex gap-space-md items-center">
+<div class="relative w-28 h-24 rounded-[14px] overflow-hidden shrink-0 bg-surface-container-high flex flex-col items-center justify-center text-text-tertiary">
+<span class="material-symbols-outlined text-[28px] mb-1">sentiment_dissatisfied</span>
+<span class="font-label-capsule text-label-capsule">已下架</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0 justify-between h-24 py-0.5">
+<div class="flex items-start justify-between gap-1">
+<h2 class="font-headline-sm text-headline-sm text-text-secondary line-clamp-2 leading-tight">【内容已下架】莫干山春季复古友谊赛</h2>
+<button aria-label="移除失效内容" class="shrink-0 w-11 h-11 -mr-2 -mt-2 flex items-center justify-center text-text-tertiary hover:text-error active:scale-90 transition-transform" onclick="removeExpired(this)">
+<span class="material-symbols-outlined text-[22px]">delete_sweep</span>
+</button>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-error font-body-sm">该活动已截止或撤销</span>
+<button class="px-2.5 py-1 rounded-full bg-surface-variant font-label-badge text-label-badge text-text-secondary active:scale-95 transition-all" onclick="removeExpired(this)">一键移除</button>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- 底部轻提示与发现入口 -->
+<section class="flex flex-col items-center justify-center mt-space-2xl px-margin gap-space-md text-center">
+<div class="font-body-sm text-body-sm text-text-tertiary tracking-wide">
+      — 已加载全部收藏 (共28项) —
+    </div>
+<a class="group flex items-center gap-2 px-space-xl py-2.5 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 transition-all shadow-sm" href="javascript:void(0)">
+<span class="font-headline-sm text-headline-sm text-text-primary">去发现更多好内容</span>
+<span class="material-symbols-outlined text-primary text-[18px] group-hover:translate-x-0.5 transition-transform">explore</span>
+</a>
+</section>
+<!-- 撤销提示浮层 (Toast Notification) -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none w-[90%] max-w-sm" id="toast-bar">
+<div class="bg-inverse-surface/95 text-inverse-on-surface px-space-md py-3 rounded-DEFAULT flex items-center justify-between shadow-xl backdrop-blur-sm pointer-events-auto">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[20px] shrink-0">check_circle</span>
+<span class="font-body-md text-body-md truncate" id="toast-text">已取消收藏</span>
+</div>
+<button class="shrink-0 px-3 py-1 rounded-full bg-primary text-on-primary font-headline-sm text-headline-sm ml-2 active:scale-95 transition-transform" onclick="undoFav()">
+        撤销
+      </button>
+</div>
+</div>
+</div>
+<script>
+  let lastUnfavedElement = null;
+  let lastUnfavedIcon = null;
+  let toastTimer = null;
+
+  function switchTab(category, btn) {
+    // 切换按钮高亮样式
+    document.querySelectorAll('.tab-btn').forEach(b => {
+      b.className = 'tab-btn shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-low text-text-secondary transition-all duration-200 hover:bg-surface-container';
+      const badge = b.querySelector('span:last-child');
+      if (badge) {
+        badge.className = 'font-label-capsule text-label-capsule px-1.5 py-0.5 rounded-full bg-surface-variant text-text-secondary';
+      }
+    });
+
+    btn.className = 'tab-btn shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary-container shadow-sm transition-all duration-200';
+    const activeBadge = btn.querySelector('span:last-child');
+    if (activeBadge) {
+      activeBadge.className = 'font-label-capsule text-label-capsule px-1.5 py-0.5 rounded-full bg-status-badge-bg text-status-badge-text';
+    }
+
+    // 筛选卡片流
+    const cards = document.querySelectorAll('.fav-card');
+    cards.forEach(card => {
+      if (category === 'all' || card.getAttribute('data-category') === category) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  function toggleFav(btn, title) {
+    const icon = btn.querySelector('.material-symbols-outlined');
+    const card = btn.closest('.fav-card');
+    const isFavorited = icon.style.fontVariationSettings.includes('1');
+
+    if (isFavorited) {
+      // 取消收藏
+      icon.style.fontVariationSettings = "'FILL' 0";
+      icon.classList.remove('text-primary');
+      icon.classList.add('text-text-tertiary');
+      card.style.opacity = '0.4';
+
+      lastUnfavedElement = card;
+      lastUnfavedIcon = icon;
+      showToast(`已将「${title}」移出收藏`);
+    } else {
+      // 重新收藏
+      icon.style.fontVariationSettings = "'FILL' 1";
+      icon.classList.add('text-primary');
+      icon.classList.remove('text-text-tertiary');
+      card.style.opacity = '1';
+      hideToast();
+    }
+  }
+
+  function removeExpired(btn) {
+    const card = document.getElementById('expired-card');
+    if (card) {
+      card.style.transform = 'scale(0.95)';
+      card.style.opacity = '0';
+      setTimeout(() => {
+        card.remove();
+        showToast('已移除失效收藏');
+      }, 200);
+    }
+  }
+
+  function showToast(message) {
+    const toast = document.getElementById('toast-bar');
+    const toastText = document.getElementById('toast-text');
+    toastText.innerText = message;
+
+    clearTimeout(toastTimer);
+    toast.classList.remove('translate-y-24', 'opacity-0');
+    toast.classList.add('translate-y-0', 'opacity-100');
+
+    toastTimer = setTimeout(() => {
+      hideToast();
+    }, 4500);
+  }
+
+  function hideToast() {
+    const toast = document.getElementById('toast-bar');
+    toast.classList.remove('translate-y-0', 'opacity-100');
+    toast.classList.add('translate-y-24', 'opacity-0');
+  }
+
+  function undoFav() {
+    if (lastUnfavedElement && lastUnfavedIcon) {
+      lastUnfavedIcon.style.fontVariationSettings = "'FILL' 1";
+      lastUnfavedIcon.classList.add('text-primary');
+      lastUnfavedIcon.classList.remove('text-text-tertiary');
+      lastUnfavedElement.style.opacity = '1';
+      hideToast();
+    }
+  }
+</script></main>
+
+</body></html>

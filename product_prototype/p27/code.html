@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack_action_referral_rules" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "error-container": "#ffdad6", "on-tertiary": "#ffffff", "primary-fixed-dim": "#82dd21", "surface-container-low": "#f3f4ed", "on-tertiary-fixed-variant": "#285000", "outline": "#707a64", "primary-fixed": "#9dfb41", "surface-container": "#edefe8", "on-primary": "#ffffff", "on-secondary-container": "#4c6a45", "surface-container-lowest": "#ffffff", "outline-variant": "#c0cab0", "rating-green": "#2F9E18", "on-surface": "#191c18", "secondary-container": "#c7e9bb", "on-tertiary-container": "#336300", "surface-tint-green": "#EBFCD8", "error": "#ba1a1a", "primary": "#396a00", "on-background": "#191c18", "surface-variant": "#e1e3dc", "brand-accent-green": "#76D11B", "text-tertiary": "#9CA49A", "on-tertiary-fixed": "#0d2000", "surface-container-highest": "#e1e3dc", "border-subtle": "#EBF0E8", "surface-canvas": "#F7F9F6", "secondary-fixed": "#c9ecbe", "surface-bright": "#f9faf3", "tertiary-container": "#89e634", "on-primary-fixed": "#0d2000", "surface-dim": "#d9dbd4", "on-surface-variant": "#404a36", "text-primary": "#111410", "surface-tint": "#396a00", "on-secondary-fixed": "#052105", "background": "#f9faf3", "surface": "#f9faf3", "surface-container-high": "#e7e9e2", "on-secondary": "#ffffff", "inverse-on-surface": "#f0f1ea", "accent-banner-from": "#D5F97E", "tertiary-fixed": "#9cfb48", "text-secondary": "#6A7268", "inverse-surface": "#2e312d", "on-error-container": "#93000a", "on-primary-fixed-variant": "#2a5000", "accent-banner-to": "#E8FBE1", "on-error": "#ffffff", "on-primary-container": "#356300", "status-badge-text": "#1E3A1A", "inverse-primary": "#82dd21", "surface-tint-mint": "#DDF9E6", "tertiary": "#376b00", "status-badge-bg": "#E9F8D6", "secondary": "#486641", "tertiary-fixed-dim": "#81dd2a", "secondary-fixed-dim": "#aed0a3", "on-secondary-fixed-variant": "#314e2c", "primary-container": "#8ae62c", "surface-card": "#FFFFFF" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-lg": "1rem", "margin-detail": "1.25rem", "gutter-waterfall": "0.5rem", "margin": "1rem", "space-xs": "0.25rem", "space-xl": "1.25rem", "space-xxs": "0.125rem", "space-md": "0.75rem", "gutter": "0.75rem", "space-sm": "0.5rem", "space-2xl": "1.5rem" }, "fontFamily": { "headline-md": ["Plus Jakarta Sans"], "tabbar-label": ["Inter"], "display-hero": ["Plus Jakarta Sans"], "label-badge": ["Inter"], "label-capsule": ["Inter"], "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"] }, "fontSize": { "headline-md": ["17px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "tabbar-label": ["10px", { "lineHeight": "14px", "fontWeight": "600" }], "display-hero": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-badge": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "label-capsule": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "body-md": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["15px", { "lineHeight": "22px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#f9faf3;-webkit-tap-highlight-color:transparent;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] pt-safe"><div class="h-14 flex items-center justify-between pl-2 pr-[105px]"><button aria-label="返回" class="w-11 h-11 flex items-center justify-center rounded-full active:bg-surface-container-high transition-colors text-text-primary" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">chevron_left</span></button><h1 class="flex-1 text-center font-headline-md text-headline-md text-text-primary truncate px-1">分享优惠与返利设置</h1><div aria-hidden="true" class="w-11 h-11 shrink-0 pointer-events-none opacity-0"></div></div></header><main class="flex flex-col relative w-full pt-14 pb-[88px] bg-surface min-h-screen"><div class="flex flex-col w-full px-margin pb-6 gap-y-4">
+<!-- 顶栏状态与说明区域已由 App Shell 适配，此处直接进入内容流 -->
+<!-- 1. 实时收益与成效看板预估（数据激励顶置） -->
+<section class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-[0_6px_20px_-4px_rgba(22,45,18,0.04)] flex flex-col gap-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">insights</span>
+<h2 class="font-headline-sm text-headline-sm text-text-primary">近30天裂变成效数据</h2>
+</div>
+<span class="font-label-capsule text-label-capsule px-2 py-0.5 rounded-full bg-status-badge-bg text-status-badge-text">效果极佳</span>
+</div>
+<div class="grid grid-cols-3 gap-2 pt-1">
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col justify-between">
+<span class="font-body-sm text-body-sm text-text-secondary">促成订单</span>
+<div class="flex items-baseline gap-0.5 mt-1">
+<span class="font-display-hero text-headline-lg font-bold text-text-primary">48</span>
+<span class="font-label-badge text-label-badge text-text-secondary">笔</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col justify-between">
+<span class="font-body-sm text-body-sm text-text-secondary">裂变GMV</span>
+<div class="flex items-baseline gap-0.5 mt-1">
+<span class="font-label-badge text-label-badge text-primary font-bold">¥</span>
+<span class="font-headline-md text-headline-md font-bold text-text-primary truncate">21,560</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col justify-between">
+<span class="font-body-sm text-body-sm text-text-secondary">券核销率</span>
+<div class="flex items-baseline gap-0.5 mt-1">
+<span class="font-display-hero text-headline-lg font-bold text-rating-green">66.7</span>
+<span class="font-label-badge text-label-badge text-rating-green">%</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low/70 rounded-lg px-3 py-2 text-text-secondary">
+<div class="flex items-center gap-1 text-text-secondary">
+<span class="material-symbols-outlined text-[15px]">confirmation_number</span>
+<span class="font-body-sm text-body-sm">累计发放 48 张 · 已核销 32 张</span>
+</div>
+<span class="font-body-sm text-body-sm text-primary font-medium">查看明细</span>
+</div>
+</section>
+<!-- 2. 裂变营销总开关卡片（青柠绿渐变氛围卡片） -->
+<section class="relative overflow-hidden rounded-DEFAULT bg-gradient-to-br from-accent-banner-from to-accent-banner-to p-space-lg shadow-[0_10px_28px_-6px_rgba(138,230,44,0.28)]">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">share_reviews</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-status-badge-text">启用商品裂变分享优惠</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant/80">好友得实惠 · 推荐人享返利</p>
+</div>
+</div>
+<!-- iOS 风格绿色 Switch -->
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer" id="master-switch" type="checkbox"/>
+<div class="w-12 h-7 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-6 after:w-6 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="bg-surface-container-lowest/80 backdrop-blur-sm rounded-xl p-3 flex gap-2.5 items-start">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">schema</span>
+<p class="font-body-sm text-body-sm text-status-badge-text leading-relaxed">
+<span class="font-semibold text-text-primary">规则原理：</span>球友 A 分享商品给球友 B，B 成功下单并支付后，系统自动给 A 发放一张该商户指定折扣券；单层裂变，促成球友间真实种草复购。
+      </p>
+</div>
+</section>
+<!-- 3. 折扣力度配置模块 -->
+<section class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-[0_6px_20px_-4px_rgba(22,45,18,0.04)] flex flex-col gap-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">percent</span>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">折扣力度配置</h3>
+</div>
+<span class="font-body-sm text-body-sm text-text-secondary">应付百分比立减</span>
+</div>
+<!-- 赠送折扣率快速选择胶囊 -->
+<div class="flex flex-col gap-y-2">
+<div class="flex items-center justify-between">
+<label class="font-body-md text-body-md text-text-primary font-medium">赠送推荐人折扣券</label>
+<span class="font-headline-sm text-headline-sm text-primary font-bold" id="selected-discount-text">9.0 折（立减 10%）</span>
+</div>
+<div class="grid grid-cols-4 gap-2 pt-1" id="discount-selector">
+<button class="h-11 rounded-xl font-label-badge text-label-badge font-semibold transition-all flex flex-col items-center justify-center bg-surface-container-low text-text-secondary" data-val="95" type="button">
+<span>95 折</span>
+<span class="font-tabbar-label text-tabbar-label font-normal scale-90">立减5%</span>
+</button>
+<button class="h-11 rounded-xl font-label-badge text-label-badge font-bold transition-all flex flex-col items-center justify-center bg-status-badge-bg text-status-badge-text shadow-sm shadow-brand-accent-green/20" data-val="90" type="button">
+<span>9 折</span>
+<span class="font-tabbar-label text-tabbar-label font-normal scale-90">推荐设置</span>
+</button>
+<button class="h-11 rounded-xl font-label-badge text-label-badge font-semibold transition-all flex flex-col items-center justify-center bg-surface-container-low text-text-secondary" data-val="85" type="button">
+<span>85 折</span>
+<span class="font-tabbar-label text-tabbar-label font-normal scale-90">立减15%</span>
+</button>
+<button class="h-11 rounded-xl font-label-badge text-label-badge font-semibold transition-all flex flex-col items-center justify-center bg-surface-container-low text-text-secondary" data-val="80" type="button">
+<span>8 折</span>
+<span class="font-tabbar-label text-tabbar-label font-normal scale-90">大促力度</span>
+</button>
+</div>
+</div>
+<!-- 门槛选项 -->
+<div class="flex flex-col gap-y-2 pt-1">
+<label class="font-body-md text-body-md text-text-primary font-medium">折扣券使用门槛</label>
+<div class="grid grid-cols-2 gap-2.5">
+<label class="relative flex flex-col p-3 rounded-xl bg-status-badge-bg/70 cursor-pointer">
+<input checked="" class="sr-only" name="coupon-threshold" type="radio" value="none"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-headline-sm text-headline-sm text-status-badge-text font-bold">无门槛立减</span>
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">最多每单抵扣一张</span>
+</label>
+<label class="relative flex flex-col p-3 rounded-xl bg-surface-container-low cursor-pointer">
+<input class="sr-only" name="coupon-threshold" type="radio" value="tiered"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-headline-sm text-headline-sm text-text-secondary font-semibold">满额可用</span>
+<span class="material-symbols-outlined text-[18px] text-text-tertiary">radio_button_unchecked</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-tertiary">满 ¥199 方可核销</span>
+</label>
+</div>
+</div>
+</section>
+<!-- 4. 适用商品范围模块 -->
+<section class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-[0_6px_20px_-4px_rgba(22,45,18,0.04)] flex flex-col gap-y-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">category</span>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">适用商品范围</h3>
+</div>
+<span class="font-label-badge text-label-badge text-text-secondary bg-surface-container px-2 py-0.5 rounded-full">当前生效 8 款</span>
+</div>
+<!-- 选项一：全店通用 -->
+<div class="p-3 rounded-xl bg-status-badge-bg/60 flex items-start justify-between cursor-pointer">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-primary mt-0.5" style="font-variation-settings: 'FILL' 1;">radio_button_checked</span>
+<div>
+<span class="font-headline-sm text-headline-sm text-status-badge-text font-bold block">全店在售商品通用</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">包含当前商户上架的全部专业匹克球拍、比赛用球及训练护具</span>
+</div>
+</div>
+<span class="font-label-capsule text-label-capsule bg-surface-container-lowest text-primary px-2 py-0.5 rounded-full shadow-sm shrink-0">默认推荐</span>
+</div>
+<!-- 选项二：指定商品参与 -->
+<div class="p-3 rounded-xl bg-surface-container-low flex items-start justify-between cursor-pointer opacity-70">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-text-tertiary mt-0.5">radio_button_unchecked</span>
+<div>
+<span class="font-headline-sm text-headline-sm text-text-primary font-medium block">指定特定商品参与</span>
+<span class="font-body-sm text-body-sm text-text-tertiary">自定义勾选促销款或毛利空间高的主推装备（支持多选）</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-text-tertiary shrink-0">chevron_right</span>
+</div>
+<!-- 排除商品提示 -->
+<div class="flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-high/60 text-text-secondary">
+<span class="material-symbols-outlined text-[16px] text-text-secondary shrink-0">info</span>
+<span class="font-body-sm text-body-sm leading-tight">排除商品说明：特价清仓配件周边与球馆临时散客券不参与返利。</span>
+</div>
+</section>
+<!-- 5. 归因与有效期规则参数设置 -->
+<section class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-[0_6px_20px_-4px_rgba(22,45,18,0.04)] flex flex-col gap-y-4">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">security_update_good</span>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">归因与风控安全规则</h3>
+</div>
+<!-- 归因窗口 -->
+<div class="flex flex-col gap-y-2">
+<div class="flex items-center justify-between">
+<label class="font-body-md text-body-md text-text-primary font-medium">裂变归因窗口</label>
+<span class="font-body-sm text-body-sm text-text-secondary">点击卡片起计</span>
+</div>
+<div class="grid grid-cols-4 gap-2" id="attribution-days-selector">
+<button class="h-9 rounded-lg font-label-badge text-label-badge bg-surface-container-low text-text-secondary font-medium" type="button">3 天内</button>
+<button class="h-9 rounded-lg font-label-badge text-label-badge bg-status-badge-bg text-status-badge-text font-bold" type="button">7 天内</button>
+<button class="h-9 rounded-lg font-label-badge text-label-badge bg-surface-container-low text-text-secondary font-medium" type="button">15 天内</button>
+<button class="h-9 rounded-lg font-label-badge text-label-badge bg-surface-container-low text-text-secondary font-medium" type="button">30 天内</button>
+</div>
+</div>
+<!-- 折扣券有效期 -->
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-3 rounded-xl">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">奖励折扣券有效期</span>
+<span class="font-body-sm text-body-sm text-text-secondary">自发放时刻开始计算</span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-lowest px-3 py-1.5 rounded-lg shadow-sm">
+<span class="font-headline-sm text-headline-sm font-bold text-text-primary">30</span>
+<span class="font-body-sm text-body-sm text-text-secondary">天内有效</span>
+</div>
+</div>
+<!-- 防作弊风控设置勾选 -->
+<div class="flex flex-col gap-y-2.5 pt-1">
+<span class="font-body-md text-body-md text-text-primary font-medium">风控安全开关</span>
+<!-- 风控项 1 -->
+<label class="flex items-start gap-2.5 cursor-pointer">
+<div class="w-5 h-5 rounded bg-primary text-on-primary flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">防自购套利拦截</span>
+<span class="font-body-sm text-body-sm text-text-secondary">分享人与购买人为同一手机号、同实名微信号或同设备时不发放奖励</span>
+</div>
+</label>
+<!-- 风控项 2 -->
+<label class="flex items-start gap-2.5 cursor-pointer">
+<div class="w-5 h-5 rounded bg-primary text-on-primary flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-primary font-medium">退款自动冲正与作废</span>
+<span class="font-body-sm text-body-sm text-text-secondary">被推荐订单发生全额退款或售后关闭时，推荐人未使用的折扣券自动作废</span>
+</div>
+</label>
+</div>
+</section>
+<!-- 提示与说明底部辅助文案 -->
+<div class="flex items-center justify-center gap-1.5 px-2 text-center text-text-tertiary">
+<span class="material-symbols-outlined text-[14px]">lock_reset</span>
+<span class="font-body-sm text-body-sm">修改后将对新创建的分享与订单生效，已生成的订单不受影响</span>
+</div>
+</div>
+<script>
+  // 简易交互脚本：折扣率选项切换与状态回显
+  (function() {
+    const discountButtons = document.querySelectorAll('#discount-selector button');
+    const discountText = document.getElementById('selected-discount-text');
+    const discountMap = {
+      '95': '9.5 折（立减 5%）',
+      '90': '9.0 折（立减 10%）',
+      '85': '8.5 折（立减 15%）',
+      '80': '8.0 折（立减 20%）'
+    };
+
+    discountButtons.forEach(btn => {
+      btn.addEventListener('click', function() {
+        discountButtons.forEach(b => {
+          b.className = 'h-11 rounded-xl font-label-badge text-label-badge font-semibold transition-all flex flex-col items-center justify-center bg-surface-container-low text-text-secondary';
+        });
+        this.className = 'h-11 rounded-xl font-label-badge text-label-badge font-bold transition-all flex flex-col items-center justify-center bg-status-badge-bg text-status-badge-text shadow-sm shadow-brand-accent-green/20';
+        const val = this.getAttribute('data-val');
+        if (discountText && discountMap[val]) {
+          discountText.textContent = discountMap[val];
+        }
+      });
+    });
+
+    // 归因天数切换
+    const dayButtons = document.querySelectorAll('#attribution-days-selector button');
+    dayButtons.forEach(btn => {
+      btn.addEventListener('click', function() {
+        dayButtons.forEach(b => {
+          b.className = 'h-9 rounded-lg font-label-badge text-label-badge bg-surface-container-low text-text-secondary font-medium';
+        });
+        this.className = 'h-9 rounded-lg font-label-badge text-label-badge bg-status-badge-bg text-status-badge-text font-bold';
+      });
+    });
+
+    // 底部保存按钮微反馈
+    const saveBtn = document.getElementById('btn-save-referral-rules');
+    if (saveBtn) {
+      saveBtn.addEventListener('click', function() {
+        const originalText = this.innerHTML;
+        this.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px] mr-1.5">progress_activity</span> 正在保存规则...';
+        this.disabled = true;
+        setTimeout(() => {
+          this.innerHTML = '<span class="material-symbols-outlined text-[20px] mr-1.5" style="font-variation-settings: \'FILL\' 1;">check_circle</span> 规则保存并已生效';
+          setTimeout(() => {
+            this.innerHTML = originalText;
+            this.disabled = false;
+          }, 1800);
+        }, 600);
+      });
+    }
+  })();
+</script></main><footer class="fixed bottom-0 left-0 right-0 z-50 bg-surface-card/90 backdrop-blur-xl shadow-[0_-4px_16px_rgba(0,0,0,0.03)] pb-safe"><div class="h-[68px] px-margin flex items-center"><button class="w-full h-12 rounded-full bg-primary-container text-status-badge-text font-headline-sm text-headline-sm font-bold shadow-[0_8px_20px_-4px_rgba(138,230,44,0.35)] flex items-center justify-center active:scale-[0.98] transition-all" id="btn-save-referral-rules" type="button">保存并生效规则</button></div></footer></body></html>
